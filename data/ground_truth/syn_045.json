@@ -1,0 +1,89 @@
+{
+  "name": "Arnav Joshi",
+  "email": "arnav_joshi@outlook.com",
+  "phone": "+91 94556 65802",
+  "education": [
+    {
+      "degree": "MCA",
+      "institution": "Graphic Era University",
+      "start_date": "2021-07",
+      "end_date": "2025-06",
+      "cgpa": 8.4
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Ryan International School Mumbai",
+      "start_date": null,
+      "end_date": "2021-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Associate Software Engineer",
+      "company": "Freshworks",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "description": "Built Power BI reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "Research Intern",
+      "company": "Navikenz",
+      "start_date": "2024-06",
+      "end_date": "2024-08",
+      "description": "Developed REST APIs in Python used by 3 internal teams."
+    },
+    {
+      "role": "Research Intern",
+      "company": "Fractal Analytics",
+      "start_date": "2023-06",
+      "end_date": "2023-08",
+      "description": "Built a churn prediction model using PyTorch."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Tata Consultancy Services",
+      "start_date": "2022-06",
+      "end_date": "2022-08",
+      "description": "Developed REST APIs in Node.js used by 3 internal teams."
+    }
+  ],
+  "skills": [
+    "Pandas",
+    "JavaScript",
+    "PostgreSQL",
+    "Node.js",
+    "Power BI",
+    "Python",
+    "TensorFlow",
+    "Scikit-learn",
+    "PyTorch"
+  ],
+  "projects": [
+    {
+      "title": "Crop Yield Predictor",
+      "description": "predicts crop yield from weather and soil data",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "TensorFlow"
+      ]
+    },
+    {
+      "title": "Movie Recommender",
+      "description": "content-based movie recommendations from user ratings",
+      "technologies": [
+        "Python",
+        "Scikit-learn"
+      ]
+    },
+    {
+      "title": "Traffic Sign Classifier",
+      "description": "CNN that recognises Indian traffic signs",
+      "technologies": [
+        "Python",
+        "PyTorch"
+      ]
+    }
+  ]
+}

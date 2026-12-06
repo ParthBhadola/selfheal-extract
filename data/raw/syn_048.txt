@@ -1,0 +1,41 @@
+Rohan Singh
+rsingh@yahoo.in | 9392956587
+CAREER OBJECTIVE: Seeking a challenging role at a top company like Google where I can grow.
+LinkedIn: linkedin.com/in/rohan-singh
+
+
+EDUCATION
+M.Tech in Artificial Intelligence
+SRM Institute of Science and Technology | Aug 2018 - May 2022 | CGPA: 7.6
+
+Class XII (CBSE)
+St. Xavier's School Jaipur | Passed: Mar 2018 | Percentage: 80.1%
+
+EXPERIENCE
+Software Engineer Intern - Deloitte
+Jun 2021 - Aug 2021
+Wrote Flask services for order processing.
+
+PROJECTS
+Sales Dashboard (SQL, Excel, Power BI)
+Interactive dashboard for regional sales KPIs.
+
+Crop Yield Predictor (TensorFlow, Python, Pandas)
+Predicts crop yield from weather and soil data.
+
+Fake News Detector (Scikit-learn, Flask)
+Classifies news headlines as real or fake.
+
+SKILLS
+Python, Kubernetes, PyTorch, Docker, SQL, Excel, Power BI, TensorFlow, Pandas, Scikit-learn, Flask
+
+HOBBIES
+Cricket, chess, reading
+
+LANGUAGES
+English, Hindi
+
+REFERENCES
+Dr. A. K. Singh, Professor, SRM Institute of Science and Technology
+
+DECLARATION: I hereby declare that the above information is true. - Rohan Singh

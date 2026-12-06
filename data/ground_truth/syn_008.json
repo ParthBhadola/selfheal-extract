@@ -1,0 +1,29 @@
+{
+  "name": "Gurpreet Saxena",
+  "email": "gurpreet_saxena@outlook.com",
+  "phone": "9927982963",
+  "education": [
+    {
+      "degree": "B.Tech CSE (Data Science)",
+      "institution": "Graphic Era University",
+      "start_date": "2023-08",
+      "end_date": "2027-06",
+      "cgpa": 9.6
+    }
+  ],
+  "experience": [
+    {
+      "role": "ML Engineer Intern",
+      "company": "Tata Consultancy Services",
+      "start_date": "2025-06",
+      "end_date": "2025-07",
+      "description": "Rebuilt the admin dashboard frontend in JavaScript."
+    }
+  ],
+  "skills": [
+    "PostgreSQL",
+    "JavaScript",
+    "Tableau"
+  ],
+  "projects": []
+}

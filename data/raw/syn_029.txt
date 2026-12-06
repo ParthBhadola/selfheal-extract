@@ -1,0 +1,22 @@
+Tanvi Gupta
+tanvi.gupta@gmail.com
+
+EDUCATION
+B.Tech CSE (Data Science)
+BITS Pilani | 08/2022 - 06/2026 | CGPA: 7.0
+
+EXPERIENCE
+Software Engineer Intern - Freshworks
+06/2025 - 07/2025
+Developed REST APIs in Django used by 3 internal teams.
+
+Data Science Intern - Tech Mahindra
+06/2024 - 07/2024
+Developed REST APIs in FastAPI used by 3 internal teams.
+
+Data Science Intern - Zomato
+06/2023 - 07/2023
+Wrote Django services for order processing.
+
+SKILLS
+Git, Pandas, MongoDB, JavaScript, Node.js, PostgreSQL, Django, LangChain, FastAPI, Python

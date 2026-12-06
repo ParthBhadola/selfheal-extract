@@ -1,0 +1,15 @@
+Naam: Riya Mehta
+Contact: riyam22@gmail.com, phone 9771641650
+
+Padhai Likhai (Education):
+- B.Tech CSE (Data Science), NIT Trichy se (July 2020 se May 2024 tak), CGPA: 8.6
+- Class XII (CBSE), Ryan International School Mumbai se (March 2020 mein pass kiya), Percentage: 81.8%
+
+Kaam ka Anubhav:
+- Tech Mahindra mein Associate Software Engineer (July 2024 se abhi tak). Scikit-learn ke saath ML models train aur evaluate kiye.
+
+Projects jo maine banaye:
+- Chat Application: ek real-time chatting app. Tech: Node.js, MongoDB
+- Movie Recommender: ek movie suggestions dene wala system. Tech: Python, Scikit-learn, Pandas
+
+Skills jo aate hain: Pandas, SQL, Tableau, Docker, Node.js, MongoDB, Python, Scikit-learn

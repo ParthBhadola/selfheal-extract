@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+mlruns/
+mlartifacts/
+.DS_Store
+logs/
+mlflow.db
+results/cache/
+results/dry_run/
+.streamlit/secrets.toml

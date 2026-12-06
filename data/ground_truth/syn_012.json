@@ -1,0 +1,53 @@
+{
+  "name": "Ananya Das",
+  "email": "ananya.das@gmail.com",
+  "phone": "+91-9404713332",
+  "education": [
+    {
+      "degree": "MCA",
+      "institution": "NIT Trichy",
+      "start_date": "2018-08",
+      "end_date": "2022-05",
+      "cgpa": 9.1
+    }
+  ],
+  "experience": [
+    {
+      "role": "Data Analyst",
+      "company": "Mu Sigma",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "description": "Built Pandas reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Bytecraft Labs",
+      "start_date": "2020-06",
+      "end_date": "2020-07",
+      "description": "Built NumPy reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Flipkart",
+      "start_date": "2019-06",
+      "end_date": "2019-07",
+      "description": "Developed REST APIs in Python used by 3 internal teams."
+    }
+  ],
+  "skills": [
+    "NumPy",
+    "Pandas",
+    "Flask",
+    "Python"
+  ],
+  "projects": [
+    {
+      "title": "Movie Recommender",
+      "description": "content-based movie recommendations from user ratings",
+      "technologies": [
+        "Python",
+        "Pandas"
+      ]
+    }
+  ]
+}

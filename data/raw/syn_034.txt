@@ -1,0 +1,25 @@
+Tanvi Kulkarni
+Curriculum  Vitae
+tkulkarni@yahoo.in | +91-9645985356
+
+E D U C A T I O N
+B.Tech CSE (Data Science)
+NIT Trichy | Aug 2018
+- Jun 2022 | CGPA: 7.7
+
+Class XII (CBSE)
+Kendriya Vidyalaya Dehradun | Passed: Mar 2018 | Percentage: 96.0%
+
+Page 1 of 2
+E X P E R I E N C E
+ML Engineer Intern - Mu Sigma
+Jun 2020 - Jul 2020
+●  Cleaned and analysed customer data using SQL.
+
+Research Intern - Tata Consultancy Services
+Jun 2019 - Jul 2019
+●  Built Spark reports that cut weekly reporting time by 30%.
+
+S K I L L S
+LangChain, SQL, Power BI, Spark, Tableau
+Page 2 of 2

@@ -1,0 +1,29 @@
+Shreya Das
+shreya.das@gmail.com | +91-9928393291
+
+EDUCATION
+B.Sc. Data Science
+Amity University Noida | July 2019 - June 2023 | Percentage: 62.7%
+
+Class XII (CBSE)
+Kendriya Vidyalaya Dehradun | Passed: March 2019 | Percentage: 83.5%
+
+EXPERIENCE
+Associate Software Engineer - Fractal Analytics
+July 2023 - Present
+Rebuilt the admin dashboard frontend in React.
+
+Data Science Intern - HCLTech
+June 2022 - July 2022
+Wrote Node.js services for order processing.
+
+Data Science Intern - Zoho Corporation
+June 2021 - July 2021
+Wrote Java services for order processing.
+
+PROJECTS
+Expense Tracker App (React, Node.js, MongoDB)
+Tracks daily spending with monthly reports.
+
+SKILLS
+LangChain, Node.js, Java, React, MongoDB

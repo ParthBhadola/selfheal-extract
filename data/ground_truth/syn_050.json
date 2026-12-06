@@ -1,0 +1,52 @@
+{
+  "name": "Siddharth Rao",
+  "email": "srao@yahoo.in",
+  "phone": "(919) 764-7841",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "Manipal Institute of Technology",
+      "start_date": "2018-08",
+      "end_date": "2022-05",
+      "cgpa": 8.0
+    }
+  ],
+  "experience": [
+    {
+      "role": "Research Intern",
+      "company": "Tata Consultancy Services",
+      "start_date": "2019-06",
+      "end_date": "2019-08",
+      "description": "Wrote Python services for order processing."
+    }
+  ],
+  "skills": [
+    "PostgreSQL",
+    "C++",
+    "Tableau",
+    "Java",
+    "Scikit-learn",
+    "PyTorch",
+    "Python",
+    "Pandas"
+  ],
+  "projects": [
+    {
+      "title": "Hindi Sentiment Analyzer",
+      "description": "sentiment analysis of Hindi tweets",
+      "technologies": [
+        "PyTorch",
+        "Python",
+        "Pandas"
+      ]
+    },
+    {
+      "title": "Movie Recommender",
+      "description": "content-based movie recommendations from user ratings",
+      "technologies": [
+        "Python",
+        "Pandas"
+      ]
+    }
+  ]
+}

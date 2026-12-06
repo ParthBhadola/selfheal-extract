@@ -1,0 +1,16 @@
+RIYA KULKARNI
+Email: riya_kulkarni@outlook.com
+Mobile: (947) 704-0284
+
+ACADEMIC DETAILS
+| Degree | Institution | Duration | Score |
+|---|---|---|---|
+| B.Sc. Data Science | Amity University Noida | 07/2023 - 05/2027 (Expected) | CGPA: 9.6 |
+
+PROJECTS
+| Title | Tech Stack | Summary |
+|---|---|---|
+| Fake News Detector | Python / Flask / Scikit-learn | classifies news headlines as real or fake |
+| Traffic Sign Classifier | NumPy / PyTorch / Python | CNN that recognises Indian traffic signs |
+
+| Technical Skills | PyTorch; FastAPI; Node.js; Python; Flask; Scikit-learn; NumPy |

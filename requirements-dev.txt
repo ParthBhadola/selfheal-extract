@@ -1,0 +1,7 @@
+# Everything for tests, dataset generation and experiments.
+-r requirements.txt
+pytest>=8.0
+httpx>=0.27
+reportlab>=4.0
+matplotlib>=3.8
+mlflow>=2.14

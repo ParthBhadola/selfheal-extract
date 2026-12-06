@@ -1,0 +1,24 @@
+Divya Khan
+divyak30@gmail.com | +91-9952225000
+
+EDUCATION
+B.Tech CSE (Data Science)
+IIT Delhi | Jul 2022 - Jun 2026 | Percentage: 68.4%
+
+Class XII (CBSE)
+St. Xavier's School Jaipur | Passed: Mar 2022 | Percentage: 85.3%
+
+EXPERIENCE
+ML Engineer Intern - Deloitte
+Jun 2023 - Jul 2023
+Developed REST APIs in Python used by 3 internal teams.
+
+PROJECTS
+Resume Screening Tool (Python, LangChain)
+Ranks resumes against a job description.
+
+Fake News Detector (Flask, Scikit-learn, Python)
+Classifies news headlines as real or fake.
+
+SKILLS
+FastAPI, C++, JavaScript, Git, Flask, Spark, Python, LangChain, Scikit-learn

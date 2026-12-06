@@ -1,0 +1,42 @@
+Meera Rao
+mrao@yahoo.in | (944) 041-9907
+CAREER OBJECTIVE: Seeking a challenging role at a top company like Microsoft where I can grow.
+LinkedIn: linkedin.com/in/meera-rao
+
+
+EDUCATION
+MCA
+Graphic Era University | Aug 2020 - Jun 2024 | CGPA: 8.3
+
+Class XII (CBSE)
+Doon International School | Passed: Mar 2020 | Percentage: 88.2%
+
+EXPERIENCE
+ML Engineer Intern - Freshworks
+Jun 2023 - Jul 2023
+Cleaned and analysed customer data using PostgreSQL.
+
+Software Engineer Intern - Zomato
+Jun 2021 - Jul 2021
+Wrote Flask services for order processing.
+
+PROJECTS
+Face Recognition Attendance System (Python, PyTorch, Flask)
+Marks attendance from classroom camera feed.
+
+Fake News Detector (Scikit-learn, Flask, Python)
+Classifies news headlines as real or fake.
+
+SKILLS
+Node.js, Tableau, Kubernetes, PostgreSQL, Python, PyTorch, Flask, Scikit-learn
+
+HOBBIES
+Cricket, chess, reading
+
+LANGUAGES
+English, Hindi
+
+REFERENCES
+Dr. A. K. Singh, Professor, Graphic Era University
+
+DECLARATION: I hereby declare that the above information is true. - Meera Rao

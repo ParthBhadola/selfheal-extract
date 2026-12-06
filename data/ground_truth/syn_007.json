@@ -1,0 +1,37 @@
+{
+  "name": "Sneha Gupta",
+  "email": "sgupta@yahoo.in",
+  "phone": "+91-9995226828",
+  "education": [
+    {
+      "degree": "MCA",
+      "institution": "Christ University Bangalore",
+      "start_date": "2022-07",
+      "end_date": "2026-06",
+      "cgpa": 9.6
+    }
+  ],
+  "experience": [
+    {
+      "role": "ML Engineer Intern",
+      "company": "Zomato",
+      "start_date": "2024-06",
+      "end_date": "2024-08",
+      "description": "Built Tableau reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Freshworks",
+      "start_date": "2023-06",
+      "end_date": "2023-07",
+      "description": "Built Tableau reports that cut weekly reporting time by 30%."
+    }
+  ],
+  "skills": [
+    "Kubernetes",
+    "SQL",
+    "Excel",
+    "Tableau"
+  ],
+  "projects": []
+}

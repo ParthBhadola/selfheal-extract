@@ -1,0 +1,38 @@
+Kavya Menon
+kavya_menon@outlook.com | (927) 149-4637
+CAREER OBJECTIVE: Seeking a challenging role at a top company like Microsoft where I can grow.
+LinkedIn: linkedin.com/in/kavya-menon
+
+
+EDUCATION
+M.Tech in Artificial Intelligence
+BITS Pilani | Jul 2023 - Jun 2027 (Expected) | CGPA: 8.1
+
+Class XII (CBSE)
+Kendriya Vidyalaya Dehradun | Passed: Mar 2023 | Percentage: 77.3%
+
+EXPERIENCE
+ML Engineer Intern - Tata Consultancy Services
+Jun 2026 - Jul 2026
+Built SQL reports that cut weekly reporting time by 30%.
+
+PROJECTS
+Fake News Detector (Scikit-learn, Flask, Python)
+Classifies news headlines as real or fake.
+
+College Event Portal (JavaScript, Django)
+Event registration and ticketing for college fests.
+
+SKILLS
+Power BI, PostgreSQL, TensorFlow, C++, FastAPI, SQL, Scikit-learn, Flask, Python, JavaScript, Django
+
+HOBBIES
+Cricket, chess, reading
+
+LANGUAGES
+English, Hindi
+
+REFERENCES
+Dr. A. K. Singh, Professor, BITS Pilani
+
+DECLARATION: I hereby declare that the above information is true. - Kavya Menon

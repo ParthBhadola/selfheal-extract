@@ -1,0 +1,16 @@
+SNEHA GUPTA
+Email: sgupta@yahoo.in
+Mobile: +91-9995226828
+
+ACADEMIC DETAILS
+| Degree | Institution | Duration | Score |
+|---|---|---|---|
+| MCA | Christ University Bangalore | Jul 2022 - Jun 2026 | CGPA: 9.6 |
+
+WORK EXPERIENCE
+| Company | Role | Duration | Work Done |
+|---|---|---|---|
+| Zomato | ML Engineer Intern | Jun 2024 - Aug 2024 | Built Tableau reports that cut weekly reporting time by 30%. |
+| Freshworks | Software Engineer Intern | Jun 2023 - Jul 2023 | Built Tableau reports that cut weekly reporting time by 30%. |
+
+| Technical Skills | Kubernetes; SQL; Excel; Tableau |

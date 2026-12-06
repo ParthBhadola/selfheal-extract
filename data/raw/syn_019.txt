@@ -1,0 +1,17 @@
+Naam: Rahul Nair
+Contact: rahuln47@gmail.com, phone 9487493096
+
+Padhai Likhai (Education):
+- B.Sc. Data Science, IIT Delhi se (08/2020 se 05/2024 tak), CGPA: 6.5
+
+Kaam ka Anubhav:
+- Fractal Analytics mein Full Stack Developer (07/2024 se abhi tak). Customer data ko Spark se clean aur analyse kiya.
+- Tata Consultancy Services mein ML Engineer Intern (06/2022 se 07/2022). Order processing ke liye Flask services likhi.
+- Zomato mein ML Engineer Intern (06/2021 se 08/2021). Order processing ke liye Node.js services likhi.
+
+Projects jo maine banaye:
+- Chat Application: ek real-time chatting app. Tech: JavaScript, Node.js
+- Fake News Detector: ek fake news pakadne wala model. Tech: Scikit-learn, Flask, Python
+- College Event Portal: ek college fest ke liye registration portal. Tech: Django, PostgreSQL
+
+Skills jo aate hain: SQL, C++, PyTorch, Scikit-learn, Spark, FastAPI, JavaScript, Node.js, Flask, Python, Django, PostgreSQL

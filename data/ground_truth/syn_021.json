@@ -1,0 +1,57 @@
+{
+  "name": "Kavya Reddy",
+  "email": "kavya_reddy@outlook.com",
+  "phone": "(985) 133-3320",
+  "education": [
+    {
+      "degree": "BCA",
+      "institution": "SRM Institute of Science and Technology",
+      "start_date": "2020-07",
+      "end_date": "2024-05",
+      "cgpa": 8.1
+    }
+  ],
+  "experience": [
+    {
+      "role": "Associate Software Engineer",
+      "company": "Tech Mahindra",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "description": "Cleaned and analysed customer data using MongoDB."
+    },
+    {
+      "role": "Research Intern",
+      "company": "Mu Sigma",
+      "start_date": "2023-06",
+      "end_date": "2023-08",
+      "description": "Built Spark reports that cut weekly reporting time by 30%."
+    }
+  ],
+  "skills": [
+    "Spark",
+    "React",
+    "Scikit-learn",
+    "Python",
+    "NumPy",
+    "MongoDB",
+    "Node.js"
+  ],
+  "projects": [
+    {
+      "title": "Traffic Sign Classifier",
+      "description": "CNN that recognises Indian traffic signs",
+      "technologies": [
+        "Python",
+        "NumPy"
+      ]
+    },
+    {
+      "title": "Chat Application",
+      "description": "real-time chat with group rooms",
+      "technologies": [
+        "MongoDB",
+        "Node.js"
+      ]
+    }
+  ]
+}

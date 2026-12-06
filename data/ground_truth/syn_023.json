@@ -1,0 +1,86 @@
+{
+  "name": "Siddharth Gupta",
+  "email": "siddharth.gupta@gmail.com",
+  "phone": "(939) 661-8390",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "BITS Pilani",
+      "start_date": "2020-07",
+      "end_date": "2024-06",
+      "cgpa": 9.5
+    }
+  ],
+  "experience": [
+    {
+      "role": "Associate Software Engineer",
+      "company": "HCLTech",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "description": "Wrote Django services for order processing."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Fractal Analytics",
+      "start_date": "2023-06",
+      "end_date": "2023-07",
+      "description": "Built Power BI reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Paytm",
+      "start_date": "2022-06",
+      "end_date": "2022-08",
+      "description": "Built Pandas reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Bytecraft Labs",
+      "start_date": "2021-06",
+      "end_date": "2021-07",
+      "description": "Cleaned and analysed customer data using SQL."
+    }
+  ],
+  "skills": [
+    "Spark",
+    "Pandas",
+    "Java",
+    "Git",
+    "PyTorch",
+    "NumPy",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Django",
+    "JavaScript",
+    "PostgreSQL"
+  ],
+  "projects": [
+    {
+      "title": "Traffic Sign Classifier",
+      "description": "CNN that recognises Indian traffic signs",
+      "technologies": [
+        "PyTorch",
+        "NumPy"
+      ]
+    },
+    {
+      "title": "Sales Dashboard",
+      "description": "interactive dashboard for regional sales KPIs",
+      "technologies": [
+        "SQL",
+        "Excel",
+        "Power BI"
+      ]
+    },
+    {
+      "title": "College Event Portal",
+      "description": "event registration and ticketing for college fests",
+      "technologies": [
+        "Django",
+        "JavaScript",
+        "PostgreSQL"
+      ]
+    }
+  ]
+}

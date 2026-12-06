@@ -1,0 +1,24 @@
+Pooja Das
+Curriculum  Vitae
+poojad35@gmail.com | +91 93684 38908
+
+E D U C
+A T I O N
+B.E. Information Technology
+Delhi Technological University | 07/2023 - 05/2027 (Expected) | CGPA: 8.0
+
+Class XII (CBSE)
+St. Xavier's School Jaipur |
+Page 1 of 2
+Passed: 03/2023 | Percentage: 90.3%
+
+P R O J E C T S
+Resume Screening Tool (Python, FastAPI, LangChain)
+●  Ranks resumes against a job description.
+
+Fake News Detector (Python, Scikit-learn, Flask)
+●  Classifies news headlines as real or fake.
+
+S K I L L S
+Power BI, TensorFlow, Docker, PyTorch, C++, Spark, Python, FastAPI, LangChain, Scikit-learn, Flask
+Page 2 of 2

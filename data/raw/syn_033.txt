@@ -1,0 +1,30 @@
+Yash Khan
+Curriculum  Vitae
+ykhan@yahoo.in | 9969533218
+
+E D U C A T I O N
+B.Sc. Data Science
+IIT Delhi | 07/2020
+- 06/2024 | CGPA: 8.4
+
+Class XII (CBSE)
+St. Xavier's School Jaipur | Passed: 03/2020 | Percentage: 93.6%
+
+E X P E R I E N C E
+Full Stack Developer - Paytm
+Page 1 of 2
+07/2024 - Present
+Built PostgreSQL reports that cut
+weekly reporting time by 30%.
+
+Data Science Intern - Deloitte
+06/2022 - 08/2022
+●  Built NumPy reports that cut weekly reporting time by 30%.
+
+Data Science Intern - Mu Sigma
+06/2021 - 07/2021
+Cleaned and analysed customer data using PostgreSQL.
+
+S K I L L S
+Java, Docker, PostgreSQL, NumPy
+Page 2 of 2

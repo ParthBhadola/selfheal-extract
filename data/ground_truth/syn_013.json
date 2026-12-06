@@ -1,0 +1,53 @@
+{
+  "name": "Karan Bhatt",
+  "email": "karan_bhatt@outlook.com",
+  "phone": "(991) 094-3524",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "Manipal Institute of Technology",
+      "start_date": "2022-08",
+      "end_date": "2026-05",
+      "cgpa": 9.1
+    }
+  ],
+  "experience": [
+    {
+      "role": "ML Engineer Intern",
+      "company": "HCLTech",
+      "start_date": "2023-06",
+      "end_date": "2023-08",
+      "description": "Containerised and deployed services using AWS."
+    }
+  ],
+  "skills": [
+    "C++",
+    "PostgreSQL",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Git",
+    "JavaScript",
+    "MongoDB",
+    "Node.js"
+  ],
+  "projects": [
+    {
+      "title": "College Event Portal",
+      "description": "event registration and ticketing for college fests",
+      "technologies": [
+        "JavaScript",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "Chat Application",
+      "description": "real-time chat with group rooms",
+      "technologies": [
+        "MongoDB",
+        "JavaScript",
+        "Node.js"
+      ]
+    }
+  ]
+}

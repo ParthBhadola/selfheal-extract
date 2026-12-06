@@ -1,0 +1,54 @@
+{
+  "name": "Aisha Kapoor",
+  "email": "aisha.kapoor@gmail.com",
+  "phone": "9935147672",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "BITS Pilani",
+      "start_date": "2020-08",
+      "end_date": "2024-06",
+      "cgpa": 6.8
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer Intern",
+      "company": "Tech Mahindra",
+      "start_date": "2023-06",
+      "end_date": "2023-08",
+      "description": "React mein responsive UI screens banaye."
+    },
+    {
+      "role": "Research Intern",
+      "company": "ShareChat",
+      "start_date": "2022-06",
+      "end_date": "2022-08",
+      "description": "React mein responsive UI screens banaye."
+    },
+    {
+      "role": "Research Intern",
+      "company": "Meesho",
+      "start_date": "2021-06",
+      "end_date": "2021-07",
+      "description": "Order processing ke liye Node.js services likhi."
+    }
+  ],
+  "skills": [
+    "LangChain",
+    "FastAPI",
+    "Java",
+    "React",
+    "Node.js"
+  ],
+  "projects": [
+    {
+      "title": "Expense Tracker App",
+      "description": "daily kharcha track karne wala app",
+      "technologies": [
+        "React",
+        "Node.js"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Tanvi Patel",
+  "email": "tpatel@yahoo.in",
+  "phone": "+91-9963919401",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "BITS Pilani",
+      "start_date": "2018-07",
+      "end_date": "2022-06",
+      "cgpa": 9.0
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "St. Xavier's School Jaipur",
+      "start_date": null,
+      "end_date": "2018-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full Stack Developer",
+      "company": "Swiggy",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "description": "Built Power BI reports that cut weekly reporting time by 30%."
+    }
+  ],
+  "skills": [
+    "Flask",
+    "Pandas",
+    "SQL",
+    "JavaScript",
+    "Java",
+    "Python",
+    "Power BI",
+    "Excel",
+    "PyTorch"
+  ],
+  "projects": []
+}

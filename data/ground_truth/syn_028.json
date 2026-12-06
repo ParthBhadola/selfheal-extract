@@ -1,0 +1,46 @@
+{
+  "name": "Kavya Sharma",
+  "email": "kavya_sharma@outlook.com",
+  "phone": null,
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "IIT Delhi",
+      "start_date": "2018-07",
+      "end_date": "2022-06",
+      "cgpa": 8.6
+    }
+  ],
+  "experience": [
+    {
+      "role": "Business Analyst",
+      "company": "Deloitte",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "description": "Developed REST APIs in Python used by 3 internal teams."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Mu Sigma",
+      "start_date": "2021-06",
+      "end_date": "2021-08",
+      "description": "Cleaned and analysed customer data using NumPy."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Accenture",
+      "start_date": "2020-06",
+      "end_date": "2020-08",
+      "description": "Developed REST APIs in Python used by 3 internal teams."
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "Excel",
+    "Pandas",
+    "Python",
+    "NumPy",
+    "PyTorch"
+  ],
+  "projects": []
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Siddharth Verma",
+  "email": "siddharth_verma@outlook.com",
+  "phone": "+91 93571 09965",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "VIT Vellore",
+      "start_date": "2019-08",
+      "end_date": "2023-05",
+      "cgpa": 9.3
+    }
+  ],
+  "experience": [
+    {
+      "role": "Business Analyst",
+      "company": "Flipkart",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "description": "Cleaned and analysed customer data using Pandas."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Bytecraft Labs",
+      "start_date": "2022-06",
+      "end_date": "2022-07",
+      "description": "Developed REST APIs in C++ used by 3 internal teams."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "ShareChat",
+      "start_date": "2020-06",
+      "end_date": "2020-08",
+      "description": "Containerised and deployed services using Docker."
+    }
+  ],
+  "skills": [
+    "SQL",
+    "Docker",
+    "Spark",
+    "C++",
+    "Git",
+    "Python",
+    "Scikit-learn",
+    "Flask",
+    "Pandas",
+    "PostgreSQL",
+    "JavaScript",
+    "Django"
+  ],
+  "projects": [
+    {
+      "title": "Fake News Detector",
+      "description": "classifies news headlines as real or fake",
+      "technologies": [
+        "Scikit-learn",
+        "Flask"
+      ]
+    },
+    {
+      "title": "Hindi Sentiment Analyzer",
+      "description": "sentiment analysis of Hindi tweets",
+      "technologies": [
+        "Pandas",
+        "Python"
+      ]
+    },
+    {
+      "title": "College Event Portal",
+      "description": "event registration and ticketing for college fests",
+      "technologies": [
+        "PostgreSQL",
+        "JavaScript",
+        "Django"
+      ]
+    }
+  ]
+}

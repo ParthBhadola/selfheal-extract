@@ -1,0 +1,78 @@
+{
+  "name": "Rahul Nair",
+  "email": "rahuln47@gmail.com",
+  "phone": "9487493096",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "IIT Delhi",
+      "start_date": "2020-08",
+      "end_date": "2024-05",
+      "cgpa": 6.5
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full Stack Developer",
+      "company": "Fractal Analytics",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "description": "Customer data ko Spark se clean aur analyse kiya."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Tata Consultancy Services",
+      "start_date": "2022-06",
+      "end_date": "2022-07",
+      "description": "Order processing ke liye Flask services likhi."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Zomato",
+      "start_date": "2021-06",
+      "end_date": "2021-08",
+      "description": "Order processing ke liye Node.js services likhi."
+    }
+  ],
+  "skills": [
+    "SQL",
+    "C++",
+    "PyTorch",
+    "Scikit-learn",
+    "Spark",
+    "FastAPI",
+    "JavaScript",
+    "Node.js",
+    "Flask",
+    "Python",
+    "Django",
+    "PostgreSQL"
+  ],
+  "projects": [
+    {
+      "title": "Chat Application",
+      "description": "real-time chatting app",
+      "technologies": [
+        "JavaScript",
+        "Node.js"
+      ]
+    },
+    {
+      "title": "Fake News Detector",
+      "description": "fake news pakadne wala model",
+      "technologies": [
+        "Scikit-learn",
+        "Flask",
+        "Python"
+      ]
+    },
+    {
+      "title": "College Event Portal",
+      "description": "college fest ke liye registration portal",
+      "technologies": [
+        "Django",
+        "PostgreSQL"
+      ]
+    }
+  ]
+}

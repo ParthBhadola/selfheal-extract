@@ -1,0 +1,47 @@
+{
+  "name": "Karan Chatterjee",
+  "email": "karan_chatterjee@outlook.com",
+  "phone": "+91-9744685429",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "NIT Trichy",
+      "start_date": "2020-07",
+      "end_date": "2024-06",
+      "cgpa": 6.8
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Ryan International School Mumbai",
+      "start_date": null,
+      "end_date": "2020-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Business Analyst",
+      "company": "Tech Mahindra",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "description": "Built a churn prediction model using TensorFlow."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Bytecraft Labs",
+      "start_date": "2023-06",
+      "end_date": "2023-07",
+      "description": "Developed REST APIs in Node.js used by 3 internal teams."
+    }
+  ],
+  "skills": [
+    "Git",
+    "TensorFlow",
+    "Python",
+    "React",
+    "JavaScript",
+    "Node.js",
+    "MongoDB"
+  ],
+  "projects": []
+}

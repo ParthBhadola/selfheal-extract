@@ -1,0 +1,35 @@
+Sneha Chatterjee
+snehac20@gmail.com | (920) 844-9460
+
+EDUCATION
+MCA
+Amity University Noida | Jul 2020 - Jun 2024 | CGPA: 8.0
+
+Class XII (CBSE)
+Delhi Public School R.K. Puram | Passed: Mar 2020 | Percentage: 88.1%
+
+EXPERIENCE
+Backend Developer - Navikenz
+Jul 2024 - Present
+Trained and evaluated ML models with Scikit-learn.
+
+ML Engineer Intern - HCLTech
+Jun 2023 - Aug 2023
+Developed REST APIs in C++ used by 3 internal teams.
+
+Data Science Intern - Flipkart
+Jun 2022 - Aug 2022
+Wrote Flask services for order processing.
+
+PROJECTS
+Sales Dashboard (Power BI, SQL)
+Interactive dashboard for regional sales KPIs.
+
+Fake News Detector (Scikit-learn, Python, Flask)
+Classifies news headlines as real or fake.
+
+Resume Screening Tool (Python, FastAPI)
+Ranks resumes against a job description.
+
+SKILLS
+PyTorch, Kubernetes, C++, Node.js, FastAPI, Power BI, SQL, Scikit-learn, Python, Flask

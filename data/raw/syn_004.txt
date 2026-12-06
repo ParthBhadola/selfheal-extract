@@ -1,0 +1,21 @@
+Aditya Das
+adas@yahoo.in | (936) 091-6298
+
+EDUCATION
+B.Tech in Computer Science and Engineering
+Christ University Bangalore | Aug 2021 - Jun 2025 | CGPA: 7.1
+
+EXPERIENCE
+Research Intern - Swiggy
+Jun 2022 - Jul 2022
+Cleaned and analysed customer data using Tableau.
+
+PROJECTS
+Hindi Sentiment Analyzer (Python, PyTorch)
+Sentiment analysis of Hindi tweets.
+
+Movie Recommender (Python, Scikit-learn, Pandas)
+Content-based movie recommendations from user ratings.
+
+SKILLS
+Tableau, NumPy, JavaScript, Pandas, Python, PyTorch, Scikit-learn

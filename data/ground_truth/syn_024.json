@@ -1,0 +1,52 @@
+{
+  "name": "Aarav Singh",
+  "email": "aarav.singh@gmail.com",
+  "phone": "+91-9352082631",
+  "education": [
+    {
+      "degree": "BCA",
+      "institution": "VIT Vellore",
+      "start_date": "2019-07",
+      "end_date": "2023-06",
+      "cgpa": 8.9
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Delhi Public School R.K. Puram",
+      "start_date": null,
+      "end_date": "2019-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Systems Engineer",
+      "company": "HCLTech",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "description": "Built a churn prediction model using TensorFlow."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Zomato",
+      "start_date": "2022-06",
+      "end_date": "2022-07",
+      "description": "Built a churn prediction model using LangChain."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Razorpay",
+      "start_date": "2020-06",
+      "end_date": "2020-08",
+      "description": "Cleaned and analysed customer data using Pandas."
+    }
+  ],
+  "skills": [
+    "LangChain",
+    "Java",
+    "AWS",
+    "TensorFlow",
+    "Pandas"
+  ],
+  "projects": []
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Ananya Kulkarni",
+  "email": "ananyak78@gmail.com",
+  "phone": "(949) 107-9829",
+  "education": [
+    {
+      "degree": "B.E. Information Technology",
+      "institution": "Jadavpur University",
+      "start_date": "2018-08",
+      "end_date": "2022-05",
+      "cgpa": 9.5
+    }
+  ],
+  "experience": [
+    {
+      "role": "Business Analyst",
+      "company": "Razorpay",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "description": "Rebuilt the admin dashboard frontend in JavaScript."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Paytm",
+      "start_date": "2020-06",
+      "end_date": "2020-08",
+      "description": "Wrote Node.js services for order processing."
+    }
+  ],
+  "skills": [
+    "MongoDB",
+    "Excel",
+    "React",
+    "Django",
+    "FastAPI",
+    "AWS",
+    "LangChain",
+    "Python",
+    "JavaScript",
+    "Node.js"
+  ],
+  "projects": [
+    {
+      "title": "Resume Screening Tool",
+      "description": "ranks resumes against a job description",
+      "technologies": [
+        "LangChain",
+        "FastAPI",
+        "Python"
+      ]
+    },
+    {
+      "title": "Chat Application",
+      "description": "real-time chat with group rooms",
+      "technologies": [
+        "JavaScript",
+        "Node.js"
+      ]
+    }
+  ]
+}

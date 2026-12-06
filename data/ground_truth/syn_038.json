@@ -1,0 +1,77 @@
+{
+  "name": "Gurpreet Mehta",
+  "email": "gurpreetm53@gmail.com",
+  "phone": "(963) 279-4158",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "BITS Pilani",
+      "start_date": "2020-07",
+      "end_date": "2024-06",
+      "cgpa": null
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Kendriya Vidyalaya Dehradun",
+      "start_date": null,
+      "end_date": "2020-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Data Analyst",
+      "company": "Zoho Corporation",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "description": "Wrote Node.js services for order processing."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Tata Consultancy Services",
+      "start_date": "2023-06",
+      "end_date": "2023-07",
+      "description": "Set up CI workflows with Kubernetes."
+    }
+  ],
+  "skills": [
+    "Django",
+    "Pandas",
+    "Kubernetes",
+    "Flask",
+    "LangChain",
+    "Node.js",
+    "MongoDB",
+    "PyTorch",
+    "Python",
+    "React"
+  ],
+  "projects": [
+    {
+      "title": "Chat Application",
+      "description": "real-time chat with group rooms",
+      "technologies": [
+        "Node.js",
+        "MongoDB"
+      ]
+    },
+    {
+      "title": "Face Recognition Attendance System",
+      "description": "marks attendance from classroom camera feed",
+      "technologies": [
+        "PyTorch",
+        "Flask",
+        "Python"
+      ]
+    },
+    {
+      "title": "Expense Tracker App",
+      "description": "tracks daily spending with monthly reports",
+      "technologies": [
+        "Node.js",
+        "MongoDB",
+        "React"
+      ]
+    }
+  ]
+}

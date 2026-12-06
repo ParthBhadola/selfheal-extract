@@ -1,0 +1,52 @@
+{
+  "name": "Divya Mehta",
+  "email": "divya.mehta@gmail.com",
+  "phone": "9156488296",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Christ University Bangalore",
+      "start_date": "2019-07",
+      "end_date": "2023-06",
+      "cgpa": 8.9
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full Stack Developer",
+      "company": "Tata Consultancy Services",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "description": "Containerised and deployed services using AWS."
+    }
+  ],
+  "skills": [
+    "AWS",
+    "MongoDB",
+    "FastAPI",
+    "PostgreSQL",
+    "JavaScript",
+    "Django",
+    "PyTorch",
+    "NumPy"
+  ],
+  "projects": [
+    {
+      "title": "College Event Portal",
+      "description": "event registration and ticketing for college fests",
+      "technologies": [
+        "PostgreSQL",
+        "JavaScript",
+        "Django"
+      ]
+    },
+    {
+      "title": "Traffic Sign Classifier",
+      "description": "CNN that recognises Indian traffic signs",
+      "technologies": [
+        "PyTorch",
+        "NumPy"
+      ]
+    }
+  ]
+}

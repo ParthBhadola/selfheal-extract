@@ -1,0 +1,15 @@
+Naam: Ananya Khan
+Contact: akhan@yahoo.in, phone +91-9567694547
+
+Padhai Likhai (Education):
+- MCA, VIT Vellore se (08/2020 se 06/2024 tak), CGPA: 9.2
+- Class XII (CBSE), Ryan International School Mumbai se (03/2020 mein pass kiya), Percentage: 83.2%
+
+Kaam ka Anubhav:
+- Mu Sigma mein Research Intern (06/2023 se 08/2023). Scikit-learn ke saath ML models train aur evaluate kiye.
+
+Projects jo maine banaye:
+- Face Recognition Attendance System: ek camera se attendance lagane wala system. Tech: PyTorch, Python, Flask
+- Movie Recommender: ek movie suggestions dene wala system. Tech: Pandas, Scikit-learn
+
+Skills jo aate hain: Kubernetes, Django, PostgreSQL, Tableau, Python, PyTorch, Flask, Pandas, Scikit-learn

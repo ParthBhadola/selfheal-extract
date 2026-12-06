@@ -1,0 +1,51 @@
+{
+  "name": "Aditya Das",
+  "email": "adas@yahoo.in",
+  "phone": "(936) 091-6298",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Christ University Bangalore",
+      "start_date": "2021-08",
+      "end_date": "2025-06",
+      "cgpa": 7.1
+    }
+  ],
+  "experience": [
+    {
+      "role": "Research Intern",
+      "company": "Swiggy",
+      "start_date": "2022-06",
+      "end_date": "2022-07",
+      "description": "Cleaned and analysed customer data using Tableau."
+    }
+  ],
+  "skills": [
+    "Tableau",
+    "NumPy",
+    "JavaScript",
+    "Pandas",
+    "Python",
+    "PyTorch",
+    "Scikit-learn"
+  ],
+  "projects": [
+    {
+      "title": "Hindi Sentiment Analyzer",
+      "description": "sentiment analysis of Hindi tweets",
+      "technologies": [
+        "Python",
+        "PyTorch"
+      ]
+    },
+    {
+      "title": "Movie Recommender",
+      "description": "content-based movie recommendations from user ratings",
+      "technologies": [
+        "Python",
+        "Scikit-learn",
+        "Pandas"
+      ]
+    }
+  ]
+}

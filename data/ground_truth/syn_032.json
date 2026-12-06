@@ -1,0 +1,67 @@
+{
+  "name": "Karan Mishra",
+  "email": "kmishra@yahoo.in",
+  "phone": "(986) 181-8706",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Amity University Noida",
+      "start_date": "2020-07",
+      "end_date": "2024-06",
+      "cgpa": 6.9
+    }
+  ],
+  "experience": [
+    {
+      "role": "Backend Developer",
+      "company": "Zomato",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "description": "Set up CI workflows with Docker."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Wipro",
+      "start_date": "2023-06",
+      "end_date": "2023-08",
+      "description": "Containerised and deployed services using Docker."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Mu Sigma",
+      "start_date": "2021-06",
+      "end_date": "2021-07",
+      "description": "Built responsive UI screens in React."
+    }
+  ],
+  "skills": [
+    "Excel",
+    "Git",
+    "Docker",
+    "Spark",
+    "React",
+    "Node.js",
+    "Pandas",
+    "Python",
+    "TensorFlow"
+  ],
+  "projects": [
+    {
+      "title": "Expense Tracker App",
+      "description": "tracks daily spending with monthly reports",
+      "technologies": [
+        "React",
+        "Node.js"
+      ]
+    },
+    {
+      "title": "Stock Price Forecaster",
+      "description": "forecasts closing prices with an LSTM model",
+      "technologies": [
+        "Pandas",
+        "Python",
+        "TensorFlow"
+      ]
+    }
+  ]
+}

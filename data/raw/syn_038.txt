@@ -1,0 +1,31 @@
+Gurpreet Mehta
+gurpreetm53@gmail.com | (963) 279-4158
+
+EDUCATION
+B.Sc. Data Science
+BITS Pilani | July 2020 - June 2024 | Percentage: 90.2%
+
+Class XII (CBSE)
+Kendriya Vidyalaya Dehradun | Passed: March 2020 | Percentage: 86.5%
+
+EXPERIENCE
+Data Analyst - Zoho Corporation
+July 2024 - Present
+Wrote Node.js services for order processing.
+
+ML Engineer Intern - Tata Consultancy Services
+June 2023 - July 2023
+Set up CI workflows with Kubernetes.
+
+PROJECTS
+Chat Application (Node.js, MongoDB)
+Real-time chat with group rooms.
+
+Face Recognition Attendance System (PyTorch, Flask, Python)
+Marks attendance from classroom camera feed.
+
+Expense Tracker App (Node.js, MongoDB, React)
+Tracks daily spending with monthly reports.
+
+SKILLS
+Django, Pandas, Kubernetes, Flask, LangChain, Node.js, MongoDB, PyTorch, Python, React

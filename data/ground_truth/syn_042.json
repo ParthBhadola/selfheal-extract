@@ -1,0 +1,44 @@
+{
+  "name": "Lakshmi Reddy",
+  "email": "lakshmi.reddy@gmail.com",
+  "phone": "+91-9634764290",
+  "education": [
+    {
+      "degree": "BCA",
+      "institution": "NIT Trichy",
+      "start_date": "2023-08",
+      "end_date": "2027-06",
+      "cgpa": 9.6
+    }
+  ],
+  "experience": [
+    {
+      "role": "ML Engineer Intern",
+      "company": "HCLTech",
+      "start_date": "2026-06",
+      "end_date": "2026-08",
+      "description": "Built NumPy reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Zomato",
+      "start_date": "2025-06",
+      "end_date": "2025-08",
+      "description": "Built NumPy reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "Research Intern",
+      "company": "Navikenz",
+      "start_date": "2024-06",
+      "end_date": "2024-07",
+      "description": "Cleaned and analysed customer data using Pandas."
+    }
+  ],
+  "skills": [
+    "NumPy",
+    "Pandas",
+    "Scikit-learn",
+    "Node.js"
+  ],
+  "projects": []
+}

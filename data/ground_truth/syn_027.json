@@ -1,0 +1,49 @@
+{
+  "name": "Isha Mishra",
+  "email": "imishra@yahoo.in",
+  "phone": "9730651895",
+  "education": [
+    {
+      "degree": "MCA",
+      "institution": "SRM Institute of Science and Technology",
+      "start_date": "2021-08",
+      "end_date": "2025-06",
+      "cgpa": 8.6
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Doon International School",
+      "start_date": null,
+      "end_date": "2021-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Backend Developer",
+      "company": "Meesho",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "description": "Developed REST APIs in C++ used by 3 internal teams."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Flipkart",
+      "start_date": "2022-06",
+      "end_date": "2022-07",
+      "description": "Cleaned and analysed customer data using NumPy."
+    }
+  ],
+  "skills": [
+    "SQL",
+    "NumPy",
+    "C++",
+    "MongoDB",
+    "TensorFlow",
+    "Pandas",
+    "Python",
+    "PyTorch",
+    "Flask"
+  ],
+  "projects": []
+}

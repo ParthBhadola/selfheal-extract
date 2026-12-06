@@ -1,0 +1,25 @@
+Aarav Singh
+aarav.singh@gmail.com | +91-9352082631
+
+EDUCATION
+BCA
+VIT Vellore | Jul-19 - 6/23 | CGPA: 8.9
+
+Class XII (CBSE)
+Delhi Public School R.K. Puram | Passed: Mar19 | Percentage: 79.2%
+
+EXPERIENCE
+Systems Engineer - HCLTech
+2023.07 - Till Date
+Built a churn prediction model using TensorFlow.
+
+ML Engineer Intern - Zomato
+6/22 - Jul '22
+Built a churn prediction model using LangChain.
+
+ML Engineer Intern - Razorpay
+June, 2020 - Aug-20
+Cleaned and analysed customer data using Pandas.
+
+SKILLS
+LangChain, Java, AWS, TensorFlow, Pandas

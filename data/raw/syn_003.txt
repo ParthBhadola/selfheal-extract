@@ -1,0 +1,32 @@
+Siddharth Verma
+siddharth_verma@outlook.com | +91 93571 09965
+
+EDUCATION
+B.Tech in Computer Science and Engineering
+VIT Vellore | 08/2019 - 05/2023 | CGPA: 9.3
+
+EXPERIENCE
+Business Analyst - Flipkart
+07/2023 - Present
+Cleaned and analysed customer data using Pandas.
+
+Software Engineer Intern - Bytecraft Labs
+06/2022 - 07/2022
+Developed REST APIs in C++ used by 3 internal teams.
+
+Software Engineer Intern - ShareChat
+06/2020 - 08/2020
+Containerised and deployed services using Docker.
+
+PROJECTS
+Fake News Detector (Scikit-learn, Flask)
+Classifies news headlines as real or fake.
+
+Hindi Sentiment Analyzer (Pandas, Python)
+Sentiment analysis of Hindi tweets.
+
+College Event Portal (PostgreSQL, JavaScript, Django)
+Event registration and ticketing for college fests.
+
+SKILLS
+SQL, Docker, Spark, C++, Git, Python, Scikit-learn, Flask, Pandas, PostgreSQL, JavaScript, Django

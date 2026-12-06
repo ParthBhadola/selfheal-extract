@@ -1,0 +1,76 @@
+{
+  "name": "Rohan Gupta",
+  "email": "rohan_gupta@outlook.com",
+  "phone": "+91-9355164255",
+  "education": [
+    {
+      "degree": "BCA",
+      "institution": "Christ University Bangalore",
+      "start_date": "2018-08",
+      "end_date": "2022-05",
+      "cgpa": null
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Ryan International School Mumbai",
+      "start_date": null,
+      "end_date": "2018-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Research Intern",
+      "company": "Wipro",
+      "start_date": "2021-06",
+      "end_date": "2021-08",
+      "description": "Built MongoDB reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Mu Sigma",
+      "start_date": "2019-06",
+      "end_date": "2019-08",
+      "description": "Built MongoDB reports that cut weekly reporting time by 30%."
+    }
+  ],
+  "skills": [
+    "MongoDB",
+    "C++",
+    "Power BI",
+    "TensorFlow",
+    "Scikit-learn",
+    "Python",
+    "SQL",
+    "Excel",
+    "FastAPI",
+    "LangChain"
+  ],
+  "projects": [
+    {
+      "title": "Movie Recommender",
+      "description": "content-based movie recommendations from user ratings",
+      "technologies": [
+        "Scikit-learn",
+        "Python"
+      ]
+    },
+    {
+      "title": "Sales Dashboard",
+      "description": "interactive dashboard for regional sales KPIs",
+      "technologies": [
+        "SQL",
+        "Power BI",
+        "Excel"
+      ]
+    },
+    {
+      "title": "Resume Screening Tool",
+      "description": "ranks resumes against a job description",
+      "technologies": [
+        "FastAPI",
+        "LangChain"
+      ]
+    }
+  ]
+}

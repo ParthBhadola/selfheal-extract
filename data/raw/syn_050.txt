@@ -1,0 +1,35 @@
+Siddharth Rao
+srao@yahoo.in | (919) 764-7841
+CAREER OBJECTIVE: Seeking a challenging role at a top company like Goldman Sachs where I can grow.
+LinkedIn: linkedin.com/in/siddharth-rao
+
+
+EDUCATION
+B.Sc. Data Science
+Manipal Institute of Technology | August 2018 - May 2022 | CGPA: 8.0
+
+EXPERIENCE
+Research Intern - Tata Consultancy Services
+June 2019 - August 2019
+Wrote Python services for order processing.
+
+PROJECTS
+Hindi Sentiment Analyzer (PyTorch, Python, Pandas)
+Sentiment analysis of Hindi tweets.
+
+Movie Recommender (Python, Pandas)
+Content-based movie recommendations from user ratings.
+
+SKILLS
+PostgreSQL, C++, Tableau, Java, Scikit-learn, PyTorch, Python, Pandas
+
+HOBBIES
+Cricket, chess, reading
+
+LANGUAGES
+English, Hindi
+
+REFERENCES
+Dr. A. K. Singh, Professor, Manipal Institute of Technology
+
+DECLARATION: I hereby declare that the above information is true. - Siddharth Rao

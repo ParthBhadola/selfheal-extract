@@ -1,0 +1,63 @@
+{
+  "name": "Ananya Reddy",
+  "email": "ananyar24@gmail.com",
+  "phone": "9773715057",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Manipal Institute of Technology",
+      "start_date": "2023-08",
+      "end_date": "2027-06",
+      "cgpa": 7.9
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer Intern",
+      "company": "Mu Sigma",
+      "start_date": "2024-06",
+      "end_date": "2024-08",
+      "description": "Cleaned and analysed customer data using Excel."
+    }
+  ],
+  "skills": [
+    "Power BI",
+    "SQL",
+    "Flask",
+    "AWS",
+    "Scikit-learn",
+    "Pandas",
+    "Python",
+    "Excel",
+    "MongoDB",
+    "Node.js"
+  ],
+  "projects": [
+    {
+      "title": "Movie Recommender",
+      "description": "content-based movie recommendations from user ratings",
+      "technologies": [
+        "Scikit-learn",
+        "Pandas",
+        "Python"
+      ]
+    },
+    {
+      "title": "Sales Dashboard",
+      "description": "interactive dashboard for regional sales KPIs",
+      "technologies": [
+        "SQL",
+        "Power BI",
+        "Excel"
+      ]
+    },
+    {
+      "title": "Expense Tracker App",
+      "description": "tracks daily spending with monthly reports",
+      "technologies": [
+        "MongoDB",
+        "Node.js"
+      ]
+    }
+  ]
+}

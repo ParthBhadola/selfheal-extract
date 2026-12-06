@@ -1,0 +1,71 @@
+{
+  "name": "Rohan Singh",
+  "email": "rsingh@yahoo.in",
+  "phone": "9392956587",
+  "education": [
+    {
+      "degree": "M.Tech in Artificial Intelligence",
+      "institution": "SRM Institute of Science and Technology",
+      "start_date": "2018-08",
+      "end_date": "2022-05",
+      "cgpa": 7.6
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "St. Xavier's School Jaipur",
+      "start_date": null,
+      "end_date": "2018-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer Intern",
+      "company": "Deloitte",
+      "start_date": "2021-06",
+      "end_date": "2021-08",
+      "description": "Wrote Flask services for order processing."
+    }
+  ],
+  "skills": [
+    "Python",
+    "Kubernetes",
+    "PyTorch",
+    "Docker",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "TensorFlow",
+    "Pandas",
+    "Scikit-learn",
+    "Flask"
+  ],
+  "projects": [
+    {
+      "title": "Sales Dashboard",
+      "description": "interactive dashboard for regional sales KPIs",
+      "technologies": [
+        "SQL",
+        "Excel",
+        "Power BI"
+      ]
+    },
+    {
+      "title": "Crop Yield Predictor",
+      "description": "predicts crop yield from weather and soil data",
+      "technologies": [
+        "TensorFlow",
+        "Python",
+        "Pandas"
+      ]
+    },
+    {
+      "title": "Fake News Detector",
+      "description": "classifies news headlines as real or fake",
+      "technologies": [
+        "Scikit-learn",
+        "Flask"
+      ]
+    }
+  ]
+}

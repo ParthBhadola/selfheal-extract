@@ -1,0 +1,30 @@
+Manish Mishra
+manish.mishra@gmail.com | +91 95883 65604
+
+EDUCATION
+B.Tech in Computer Science and Engineering
+Manipal Institute of Technology | 7/20 - 6/24 | CGPA: 7.3
+
+EXPERIENCE
+Systems Engineer - Tech Mahindra
+7/24 - Now
+Built a churn prediction model using LangChain.
+
+ML Engineer Intern - Zomato
+2023.06 - July, 2023
+Cleaned and analysed customer data using Tableau.
+
+Research Intern - Zoho Corporation
+2022.06 - 7/22
+Containerised and deployed services using Kubernetes.
+
+Research Intern - Deloitte
+June, 2021 - July, 2021
+Developed REST APIs in Python used by 3 internal teams.
+
+PROJECTS
+Resume Screening Tool (FastAPI, LangChain, Python)
+Ranks resumes against a job description.
+
+SKILLS
+Node.js, Kubernetes, Tableau, FastAPI, LangChain, Python

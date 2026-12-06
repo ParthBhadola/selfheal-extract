@@ -1,0 +1,45 @@
+{
+  "name": "Tanvi Kulkarni",
+  "email": "tkulkarni@yahoo.in",
+  "phone": "+91-9645985356",
+  "education": [
+    {
+      "degree": "B.Tech CSE (Data Science)",
+      "institution": "NIT Trichy",
+      "start_date": "2018-08",
+      "end_date": "2022-06",
+      "cgpa": 7.7
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Kendriya Vidyalaya Dehradun",
+      "start_date": null,
+      "end_date": "2018-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "ML Engineer Intern",
+      "company": "Mu Sigma",
+      "start_date": "2020-06",
+      "end_date": "2020-07",
+      "description": "Cleaned and analysed customer data using SQL."
+    },
+    {
+      "role": "Research Intern",
+      "company": "Tata Consultancy Services",
+      "start_date": "2019-06",
+      "end_date": "2019-07",
+      "description": "Built Spark reports that cut weekly reporting time by 30%."
+    }
+  ],
+  "skills": [
+    "LangChain",
+    "SQL",
+    "Power BI",
+    "Spark",
+    "Tableau"
+  ],
+  "projects": []
+}

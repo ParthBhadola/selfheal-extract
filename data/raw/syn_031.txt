@@ -1,0 +1,25 @@
+Divya Mehta
+Curriculum  Vitae
+divya.mehta@gmail.com | 9156488296
+
+E D U C A T I O N
+B.Tech in Computer Science and Engineering
+Christ University Bangalore | July 2019
+- June 2023 | CGPA: 8.9
+
+E X P E R I E N C E
+Full Stack Developer - Tata Consultancy Services
+July 2023 - Present
+Page 1 of 2
+●  Containerised and deployed services using AWS.
+
+P R O J E C T S
+College Event Portal (PostgreSQL, JavaScript, Django)
+●  Event registration and ticketing for college fests.
+
+Traffic Sign Classifier (PyTorch, NumPy)
+●  CNN that recognises Indian traffic signs.
+
+S K I L L S
+AWS, MongoDB, FastAPI, PostgreSQL, JavaScript, Django, PyTorch, NumPy
+Page 2 of 2

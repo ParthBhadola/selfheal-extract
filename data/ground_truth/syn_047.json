@@ -1,0 +1,37 @@
+{
+  "name": "Priya Joshi",
+  "email": "priyaj10@gmail.com",
+  "phone": "(953) 691-3550",
+  "education": [
+    {
+      "degree": "MCA",
+      "institution": "BITS Pilani",
+      "start_date": "2021-08",
+      "end_date": "2025-06",
+      "cgpa": 8.6
+    }
+  ],
+  "experience": [
+    {
+      "role": "Data Science Intern",
+      "company": "Meesho",
+      "start_date": "2023-06",
+      "end_date": "2023-07",
+      "description": "Built Tableau reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Swiggy",
+      "start_date": "2022-06",
+      "end_date": "2022-08",
+      "description": "Wrote Java services for order processing."
+    }
+  ],
+  "skills": [
+    "Tableau",
+    "Excel",
+    "Java",
+    "React"
+  ],
+  "projects": []
+}

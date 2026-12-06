@@ -1,0 +1,83 @@
+{
+  "name": "Sneha Chatterjee",
+  "email": "snehac20@gmail.com",
+  "phone": "(920) 844-9460",
+  "education": [
+    {
+      "degree": "MCA",
+      "institution": "Amity University Noida",
+      "start_date": "2020-07",
+      "end_date": "2024-06",
+      "cgpa": 8.0
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Delhi Public School R.K. Puram",
+      "start_date": null,
+      "end_date": "2020-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Backend Developer",
+      "company": "Navikenz",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "description": "Trained and evaluated ML models with Scikit-learn."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "HCLTech",
+      "start_date": "2023-06",
+      "end_date": "2023-08",
+      "description": "Developed REST APIs in C++ used by 3 internal teams."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Flipkart",
+      "start_date": "2022-06",
+      "end_date": "2022-08",
+      "description": "Wrote Flask services for order processing."
+    }
+  ],
+  "skills": [
+    "PyTorch",
+    "Kubernetes",
+    "C++",
+    "Node.js",
+    "FastAPI",
+    "Power BI",
+    "SQL",
+    "Scikit-learn",
+    "Python",
+    "Flask"
+  ],
+  "projects": [
+    {
+      "title": "Sales Dashboard",
+      "description": "interactive dashboard for regional sales KPIs",
+      "technologies": [
+        "Power BI",
+        "SQL"
+      ]
+    },
+    {
+      "title": "Fake News Detector",
+      "description": "classifies news headlines as real or fake",
+      "technologies": [
+        "Scikit-learn",
+        "Python",
+        "Flask"
+      ]
+    },
+    {
+      "title": "Resume Screening Tool",
+      "description": "ranks resumes against a job description",
+      "technologies": [
+        "Python",
+        "FastAPI"
+      ]
+    }
+  ]
+}

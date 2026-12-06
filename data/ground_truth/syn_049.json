@@ -1,0 +1,62 @@
+{
+  "name": "Kavya Menon",
+  "email": "kavya_menon@outlook.com",
+  "phone": "(927) 149-4637",
+  "education": [
+    {
+      "degree": "M.Tech in Artificial Intelligence",
+      "institution": "BITS Pilani",
+      "start_date": "2023-07",
+      "end_date": "2027-06",
+      "cgpa": 8.1
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Kendriya Vidyalaya Dehradun",
+      "start_date": null,
+      "end_date": "2023-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "ML Engineer Intern",
+      "company": "Tata Consultancy Services",
+      "start_date": "2026-06",
+      "end_date": "2026-07",
+      "description": "Built SQL reports that cut weekly reporting time by 30%."
+    }
+  ],
+  "skills": [
+    "Power BI",
+    "PostgreSQL",
+    "TensorFlow",
+    "C++",
+    "FastAPI",
+    "SQL",
+    "Scikit-learn",
+    "Flask",
+    "Python",
+    "JavaScript",
+    "Django"
+  ],
+  "projects": [
+    {
+      "title": "Fake News Detector",
+      "description": "classifies news headlines as real or fake",
+      "technologies": [
+        "Scikit-learn",
+        "Flask",
+        "Python"
+      ]
+    },
+    {
+      "title": "College Event Portal",
+      "description": "event registration and ticketing for college fests",
+      "technologies": [
+        "JavaScript",
+        "Django"
+      ]
+    }
+  ]
+}

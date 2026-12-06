@@ -1,0 +1,62 @@
+{
+  "name": "Shreya Das",
+  "email": "shreya.das@gmail.com",
+  "phone": "+91-9928393291",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "Amity University Noida",
+      "start_date": "2019-07",
+      "end_date": "2023-06",
+      "cgpa": null
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Kendriya Vidyalaya Dehradun",
+      "start_date": null,
+      "end_date": "2019-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Associate Software Engineer",
+      "company": "Fractal Analytics",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "description": "Rebuilt the admin dashboard frontend in React."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "HCLTech",
+      "start_date": "2022-06",
+      "end_date": "2022-07",
+      "description": "Wrote Node.js services for order processing."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Zoho Corporation",
+      "start_date": "2021-06",
+      "end_date": "2021-07",
+      "description": "Wrote Java services for order processing."
+    }
+  ],
+  "skills": [
+    "LangChain",
+    "Node.js",
+    "Java",
+    "React",
+    "MongoDB"
+  ],
+  "projects": [
+    {
+      "title": "Expense Tracker App",
+      "description": "tracks daily spending with monthly reports",
+      "technologies": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ]
+    }
+  ]
+}

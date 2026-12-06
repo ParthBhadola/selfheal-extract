@@ -1,0 +1,66 @@
+{
+  "name": "Neha Sharma",
+  "email": "nsharma@yahoo.in",
+  "phone": "(976) 075-6497",
+  "education": [
+    {
+      "degree": "B.Tech CSE (Data Science)",
+      "institution": "Amity University Noida",
+      "start_date": "2019-08",
+      "end_date": "2023-05",
+      "cgpa": 9.6
+    }
+  ],
+  "experience": [
+    {
+      "role": "Business Analyst",
+      "company": "Wipro",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "description": "Wrote Java services for order processing."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Tata Consultancy Services",
+      "start_date": "2022-06",
+      "end_date": "2022-07",
+      "description": "Wrote FastAPI services for order processing."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Zoho Corporation",
+      "start_date": "2021-06",
+      "end_date": "2021-08",
+      "description": "Wrote Python services for order processing."
+    }
+  ],
+  "skills": [
+    "Node.js",
+    "FastAPI",
+    "TensorFlow",
+    "Java",
+    "LangChain",
+    "Python",
+    "PostgreSQL",
+    "JavaScript"
+  ],
+  "projects": [
+    {
+      "title": "Resume Screening Tool",
+      "description": "ranks resumes against a job description",
+      "technologies": [
+        "LangChain",
+        "FastAPI",
+        "Python"
+      ]
+    },
+    {
+      "title": "College Event Portal",
+      "description": "event registration and ticketing for college fests",
+      "technologies": [
+        "PostgreSQL",
+        "JavaScript"
+      ]
+    }
+  ]
+}

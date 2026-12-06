@@ -1,0 +1,31 @@
+Rohan Gupta
+rohan_gupta@outlook.com | +91-9355164255
+
+EDUCATION
+BCA
+Christ University Bangalore | August 2018 - May 2022 | Percentage: 63.6%
+
+Class XII (CBSE)
+Ryan International School Mumbai | Passed: March 2018 | Percentage: 93.7%
+
+EXPERIENCE
+Research Intern - Wipro
+June 2021 - August 2021
+Built MongoDB reports that cut weekly reporting time by 30%.
+
+Data Science Intern - Mu Sigma
+June 2019 - August 2019
+Built MongoDB reports that cut weekly reporting time by 30%.
+
+PROJECTS
+Movie Recommender (Scikit-learn, Python)
+Content-based movie recommendations from user ratings.
+
+Sales Dashboard (SQL, Power BI, Excel)
+Interactive dashboard for regional sales KPIs.
+
+Resume Screening Tool (FastAPI, LangChain)
+Ranks resumes against a job description.
+
+SKILLS
+MongoDB, C++, Power BI, TensorFlow, Scikit-learn, Python, SQL, Excel, FastAPI, LangChain

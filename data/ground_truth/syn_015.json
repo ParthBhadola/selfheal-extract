@@ -1,0 +1,29 @@
+{
+  "name": "Kavya Saxena",
+  "email": "kavya_saxena@outlook.com",
+  "phone": "+91 99964 78772",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "UPES Dehradun",
+      "start_date": "2021-08",
+      "end_date": "2025-05",
+      "cgpa": 6.6
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer Intern",
+      "company": "Navikenz",
+      "start_date": "2023-06",
+      "end_date": "2023-07",
+      "description": "Wrote Node.js services for order processing."
+    }
+  ],
+  "skills": [
+    "Docker",
+    "Node.js",
+    "Python"
+  ],
+  "projects": []
+}

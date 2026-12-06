@@ -1,0 +1,22 @@
+Kavya Sharma
+kavya_sharma@outlook.com
+
+EDUCATION
+B.Tech in Computer Science and Engineering
+IIT Delhi | 07/2018 - 06/2022 | CGPA: 8.6
+
+EXPERIENCE
+Business Analyst - Deloitte
+07/2022 - Present
+Developed REST APIs in Python used by 3 internal teams.
+
+Software Engineer Intern - Mu Sigma
+06/2021 - 08/2021
+Cleaned and analysed customer data using NumPy.
+
+Software Engineer Intern - Accenture
+06/2020 - 08/2020
+Developed REST APIs in Python used by 3 internal teams.
+
+SKILLS
+JavaScript, Excel, Pandas, Python, NumPy, PyTorch

@@ -1,0 +1,24 @@
+Ananya Reddy
+ananyar24@gmail.com | 9773715057
+
+EDUCATION
+B.Tech in Computer Science and Engineering
+Manipal Institute of Technology | Aug 2023 - Jun 2027 (Expected) | CGPA: 7.9
+
+EXPERIENCE
+Software Engineer Intern - Mu Sigma
+Jun 2024 - Aug 2024
+Cleaned and analysed customer data using Excel.
+
+PROJECTS
+Movie Recommender (Scikit-learn, Pandas, Python)
+Content-based movie recommendations from user ratings.
+
+Sales Dashboard (SQL, Power BI, Excel)
+Interactive dashboard for regional sales KPIs.
+
+Expense Tracker App (MongoDB, Node.js)
+Tracks daily spending with monthly reports.
+
+SKILLS
+Power BI, SQL, Flask, AWS, Scikit-learn, Pandas, Python, Excel, MongoDB, Node.js

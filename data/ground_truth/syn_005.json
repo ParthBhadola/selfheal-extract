@@ -1,0 +1,51 @@
+{
+  "name": "Kavya Patel",
+  "email": "kpatel@yahoo.in",
+  "phone": "(962) 145-3189",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "IIT Delhi",
+      "start_date": "2019-08",
+      "end_date": "2023-05",
+      "cgpa": 9.3
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full Stack Developer",
+      "company": "Bytecraft Labs",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "description": "Cleaned and analysed customer data using Excel."
+    }
+  ],
+  "skills": [
+    "FastAPI",
+    "Excel",
+    "Tableau",
+    "JavaScript",
+    "PostgreSQL",
+    "Django",
+    "Node.js"
+  ],
+  "projects": [
+    {
+      "title": "College Event Portal",
+      "description": "event registration and ticketing for college fests",
+      "technologies": [
+        "JavaScript",
+        "PostgreSQL",
+        "Django"
+      ]
+    },
+    {
+      "title": "Chat Application",
+      "description": "real-time chat with group rooms",
+      "technologies": [
+        "Node.js",
+        "JavaScript"
+      ]
+    }
+  ]
+}

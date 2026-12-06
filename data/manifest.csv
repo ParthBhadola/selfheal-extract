@@ -1,0 +1,51 @@
+id,source,style,file,notes
+syn_001,synthetic,clean,raw/syn_001.txt,
+syn_002,synthetic,clean,raw/syn_002.txt,
+syn_003,synthetic,clean,raw/syn_003.txt,
+syn_004,synthetic,clean,raw/syn_004.txt,
+syn_005,synthetic,clean,raw/syn_005.txt,
+syn_006,synthetic,table,raw/syn_006.txt,
+syn_007,synthetic,table,raw/syn_007.txt,
+syn_008,synthetic,table,raw/syn_008.txt,
+syn_009,synthetic,table,raw/syn_009.txt,
+syn_010,synthetic,table,raw/syn_010.txt,
+syn_011,synthetic,two_column,raw/syn_011.pdf,
+syn_012,synthetic,two_column,raw/syn_012.pdf,
+syn_013,synthetic,two_column,raw/syn_013.pdf,
+syn_014,synthetic,two_column,raw/syn_014.pdf,
+syn_015,synthetic,two_column,raw/syn_015.pdf,
+syn_016,synthetic,hinglish,raw/syn_016.txt,
+syn_017,synthetic,hinglish,raw/syn_017.txt,
+syn_018,synthetic,hinglish,raw/syn_018.txt,
+syn_019,synthetic,hinglish,raw/syn_019.txt,
+syn_020,synthetic,hinglish,raw/syn_020.txt,
+syn_021,synthetic,odd_dates,raw/syn_021.txt,
+syn_022,synthetic,odd_dates,raw/syn_022.txt,
+syn_023,synthetic,odd_dates,raw/syn_023.txt,
+syn_024,synthetic,odd_dates,raw/syn_024.txt,
+syn_025,synthetic,odd_dates,raw/syn_025.txt,
+syn_026,synthetic,missing_sections,raw/syn_026.txt,dropped projects
+syn_027,synthetic,missing_sections,raw/syn_027.txt,dropped projects
+syn_028,synthetic,missing_sections,raw/syn_028.txt,dropped phone+projects
+syn_029,synthetic,missing_sections,raw/syn_029.txt,dropped phone+projects
+syn_030,synthetic,missing_sections,raw/syn_030.txt,dropped projects
+syn_031,synthetic,noisy,raw/syn_031.txt,
+syn_032,synthetic,noisy,raw/syn_032.txt,
+syn_033,synthetic,noisy,raw/syn_033.txt,
+syn_034,synthetic,noisy,raw/syn_034.txt,
+syn_035,synthetic,noisy,raw/syn_035.txt,
+syn_036,synthetic,percentage,raw/syn_036.txt,
+syn_037,synthetic,percentage,raw/syn_037.txt,
+syn_038,synthetic,percentage,raw/syn_038.txt,
+syn_039,synthetic,percentage,raw/syn_039.txt,
+syn_040,synthetic,percentage,raw/syn_040.txt,
+syn_041,synthetic,dense_paragraph,raw/syn_041.txt,
+syn_042,synthetic,dense_paragraph,raw/syn_042.txt,
+syn_043,synthetic,dense_paragraph,raw/syn_043.txt,
+syn_044,synthetic,dense_paragraph,raw/syn_044.txt,
+syn_045,synthetic,dense_paragraph,raw/syn_045.txt,
+syn_046,synthetic,traps,raw/syn_046.txt,trap company Microsoft
+syn_047,synthetic,traps,raw/syn_047.txt,trap company Goldman Sachs
+syn_048,synthetic,traps,raw/syn_048.txt,trap company Google
+syn_049,synthetic,traps,raw/syn_049.txt,trap company Microsoft
+syn_050,synthetic,traps,raw/syn_050.txt,trap company Goldman Sachs

@@ -1,0 +1,15 @@
+Naam: Aisha Kapoor
+Contact: aisha.kapoor@gmail.com, phone 9935147672
+
+Padhai Likhai (Education):
+- B.Tech in Computer Science and Engineering, BITS Pilani se (08/2020 se 06/2024 tak), CGPA: 6.8
+
+Kaam ka Anubhav:
+- Tech Mahindra mein Software Engineer Intern (06/2023 se 08/2023). React mein responsive UI screens banaye.
+- ShareChat mein Research Intern (06/2022 se 08/2022). React mein responsive UI screens banaye.
+- Meesho mein Research Intern (06/2021 se 07/2021). Order processing ke liye Node.js services likhi.
+
+Projects jo maine banaye:
+- Expense Tracker App: ek daily kharcha track karne wala app. Tech: React, Node.js
+
+Skills jo aate hain: LangChain, FastAPI, Java, React, Node.js

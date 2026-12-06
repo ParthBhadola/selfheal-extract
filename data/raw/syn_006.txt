@@ -1,0 +1,22 @@
+ISHA IYER
+Email: ishai20@gmail.com
+Mobile: +91 91735 74218
+
+ACADEMIC DETAILS
+| Degree | Institution | Duration | Score |
+|---|---|---|---|
+| BCA | VIT Vellore | July 2023 - May 2027 (Expected) | CGPA: 9.3 |
+
+WORK EXPERIENCE
+| Company | Role | Duration | Work Done |
+|---|---|---|---|
+| HCLTech | Software Engineer Intern | June 2026 - July 2026 | Cleaned and analysed customer data using SQL. |
+| Wipro | Data Science Intern | June 2024 - July 2024 | Built NumPy reports that cut weekly reporting time by 30%. |
+
+PROJECTS
+| Title | Tech Stack | Summary |
+|---|---|---|
+| Sales Dashboard | SQL / Power BI / Excel | interactive dashboard for regional sales KPIs |
+| Traffic Sign Classifier | PyTorch / NumPy | CNN that recognises Indian traffic signs |
+
+| Technical Skills | MongoDB; Flask; AWS; NumPy; SQL; Power BI; Excel; PyTorch |

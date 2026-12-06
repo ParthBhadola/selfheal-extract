@@ -1,0 +1,15 @@
+GURPREET SAXENA
+Email: gurpreet_saxena@outlook.com
+Mobile: 9927982963
+
+ACADEMIC DETAILS
+| Degree | Institution | Duration | Score |
+|---|---|---|---|
+| B.Tech CSE (Data Science) | Graphic Era University | Aug 2023 - Jun 2027 (Expected) | CGPA: 9.6 |
+
+WORK EXPERIENCE
+| Company | Role | Duration | Work Done |
+|---|---|---|---|
+| Tata Consultancy Services | ML Engineer Intern | Jun 2025 - Jul 2025 | Rebuilt the admin dashboard frontend in JavaScript. |
+
+| Technical Skills | PostgreSQL; JavaScript; Tableau |

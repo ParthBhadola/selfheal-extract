@@ -1,0 +1,50 @@
+{
+  "name": "Tanvi Gupta",
+  "email": "tanvi.gupta@gmail.com",
+  "phone": null,
+  "education": [
+    {
+      "degree": "B.Tech CSE (Data Science)",
+      "institution": "BITS Pilani",
+      "start_date": "2022-08",
+      "end_date": "2026-06",
+      "cgpa": 7.0
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer Intern",
+      "company": "Freshworks",
+      "start_date": "2025-06",
+      "end_date": "2025-07",
+      "description": "Developed REST APIs in Django used by 3 internal teams."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Tech Mahindra",
+      "start_date": "2024-06",
+      "end_date": "2024-07",
+      "description": "Developed REST APIs in FastAPI used by 3 internal teams."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Zomato",
+      "start_date": "2023-06",
+      "end_date": "2023-07",
+      "description": "Wrote Django services for order processing."
+    }
+  ],
+  "skills": [
+    "Git",
+    "Pandas",
+    "MongoDB",
+    "JavaScript",
+    "Node.js",
+    "PostgreSQL",
+    "Django",
+    "LangChain",
+    "FastAPI",
+    "Python"
+  ],
+  "projects": []
+}

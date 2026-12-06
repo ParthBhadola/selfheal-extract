@@ -1,0 +1,17 @@
+Tanvi Patel
+tpatel@yahoo.in | +91-9963919401
+
+EDUCATION
+B.Tech in Computer Science and Engineering
+BITS Pilani | 07/2018 - 06/2022 | CGPA: 9.0
+
+Class XII (CBSE)
+St. Xavier's School Jaipur | Passed: 03/2018 | Percentage: 90.0%
+
+EXPERIENCE
+Full Stack Developer - Swiggy
+07/2022 - Present
+Built Power BI reports that cut weekly reporting time by 30%.
+
+SKILLS
+Flask, Pandas, SQL, JavaScript, Java, Python, Power BI, Excel, PyTorch

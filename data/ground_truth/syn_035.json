@@ -1,0 +1,55 @@
+{
+  "name": "Pooja Das",
+  "email": "poojad35@gmail.com",
+  "phone": "+91 93684 38908",
+  "education": [
+    {
+      "degree": "B.E. Information Technology",
+      "institution": "Delhi Technological University",
+      "start_date": "2023-07",
+      "end_date": "2027-05",
+      "cgpa": 8.0
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "St. Xavier's School Jaipur",
+      "start_date": null,
+      "end_date": "2023-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [],
+  "skills": [
+    "Power BI",
+    "TensorFlow",
+    "Docker",
+    "PyTorch",
+    "C++",
+    "Spark",
+    "Python",
+    "FastAPI",
+    "LangChain",
+    "Scikit-learn",
+    "Flask"
+  ],
+  "projects": [
+    {
+      "title": "Resume Screening Tool",
+      "description": "ranks resumes against a job description",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "LangChain"
+      ]
+    },
+    {
+      "title": "Fake News Detector",
+      "description": "classifies news headlines as real or fake",
+      "technologies": [
+        "Python",
+        "Scikit-learn",
+        "Flask"
+      ]
+    }
+  ]
+}

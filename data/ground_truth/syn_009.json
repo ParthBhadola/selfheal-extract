@@ -1,0 +1,55 @@
+{
+  "name": "Karan Mehta",
+  "email": "karanm55@gmail.com",
+  "phone": "9832363533",
+  "education": [
+    {
+      "degree": "MCA",
+      "institution": "Delhi Technological University",
+      "start_date": "2023-08",
+      "end_date": "2027-05",
+      "cgpa": 6.8
+    }
+  ],
+  "experience": [
+    {
+      "role": "Research Intern",
+      "company": "Razorpay",
+      "start_date": "2026-06",
+      "end_date": "2026-07",
+      "description": "Set up CI workflows with Git."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Freshworks",
+      "start_date": "2025-06",
+      "end_date": "2025-08",
+      "description": "Containerised and deployed services using Git."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Swiggy",
+      "start_date": "2024-06",
+      "end_date": "2024-07",
+      "description": "Built Pandas reports that cut weekly reporting time by 30%."
+    }
+  ],
+  "skills": [
+    "Excel",
+    "Git",
+    "LangChain",
+    "Pandas",
+    "Scikit-learn",
+    "Python"
+  ],
+  "projects": [
+    {
+      "title": "Fake News Detector",
+      "description": "classifies news headlines as real or fake",
+      "technologies": [
+        "Scikit-learn",
+        "Python"
+      ]
+    }
+  ]
+}

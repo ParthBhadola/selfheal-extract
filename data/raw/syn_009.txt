@@ -1,0 +1,22 @@
+KARAN MEHTA
+Email: karanm55@gmail.com
+Mobile: 9832363533
+
+ACADEMIC DETAILS
+| Degree | Institution | Duration | Score |
+|---|---|---|---|
+| MCA | Delhi Technological University | August 2023 - May 2027 (Expected) | CGPA: 6.8 |
+
+WORK EXPERIENCE
+| Company | Role | Duration | Work Done |
+|---|---|---|---|
+| Razorpay | Research Intern | June 2026 - July 2026 | Set up CI workflows with Git. |
+| Freshworks | Data Science Intern | June 2025 - August 2025 | Containerised and deployed services using Git. |
+| Swiggy | Software Engineer Intern | June 2024 - July 2024 | Built Pandas reports that cut weekly reporting time by 30%. |
+
+PROJECTS
+| Title | Tech Stack | Summary |
+|---|---|---|
+| Fake News Detector | Scikit-learn / Python | classifies news headlines as real or fake |
+
+| Technical Skills | Excel; Git; LangChain; Pandas; Scikit-learn; Python |

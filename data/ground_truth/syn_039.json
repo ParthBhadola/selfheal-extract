@@ -1,0 +1,71 @@
+{
+  "name": "Vikram Khan",
+  "email": "vikram.khan@gmail.com",
+  "phone": "9749715626",
+  "education": [
+    {
+      "degree": "B.E. Information Technology",
+      "institution": "Amity University Noida",
+      "start_date": "2023-08",
+      "end_date": "2027-05",
+      "cgpa": null
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Doon International School",
+      "start_date": null,
+      "end_date": "2023-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "ML Engineer Intern",
+      "company": "Deloitte",
+      "start_date": "2026-06",
+      "end_date": "2026-07",
+      "description": "Cleaned and analysed customer data using Power BI."
+    },
+    {
+      "role": "Research Intern",
+      "company": "Flipkart",
+      "start_date": "2025-06",
+      "end_date": "2025-07",
+      "description": "Built MongoDB reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Zoho Corporation",
+      "start_date": "2024-06",
+      "end_date": "2024-07",
+      "description": "Built Excel reports that cut weekly reporting time by 30%."
+    }
+  ],
+  "skills": [
+    "Kubernetes",
+    "Spark",
+    "PostgreSQL",
+    "Power BI",
+    "Excel",
+    "Node.js",
+    "MongoDB"
+  ],
+  "projects": [
+    {
+      "title": "Sales Dashboard",
+      "description": "interactive dashboard for regional sales KPIs",
+      "technologies": [
+        "Power BI",
+        "Excel"
+      ]
+    },
+    {
+      "title": "Chat Application",
+      "description": "real-time chat with group rooms",
+      "technologies": [
+        "Node.js",
+        "MongoDB"
+      ]
+    }
+  ]
+}

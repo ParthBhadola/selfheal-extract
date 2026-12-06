@@ -1,0 +1,10 @@
+.env
+.venv
+results/
+mlflow.db
+logs/
+tests/
+data/
+experiments/
+app/
+**/__pycache__

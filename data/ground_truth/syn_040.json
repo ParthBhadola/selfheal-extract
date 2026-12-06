@@ -1,0 +1,60 @@
+{
+  "name": "Divya Khan",
+  "email": "divyak30@gmail.com",
+  "phone": "+91-9952225000",
+  "education": [
+    {
+      "degree": "B.Tech CSE (Data Science)",
+      "institution": "IIT Delhi",
+      "start_date": "2022-07",
+      "end_date": "2026-06",
+      "cgpa": null
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "St. Xavier's School Jaipur",
+      "start_date": null,
+      "end_date": "2022-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "ML Engineer Intern",
+      "company": "Deloitte",
+      "start_date": "2023-06",
+      "end_date": "2023-07",
+      "description": "Developed REST APIs in Python used by 3 internal teams."
+    }
+  ],
+  "skills": [
+    "FastAPI",
+    "C++",
+    "JavaScript",
+    "Git",
+    "Flask",
+    "Spark",
+    "Python",
+    "LangChain",
+    "Scikit-learn"
+  ],
+  "projects": [
+    {
+      "title": "Resume Screening Tool",
+      "description": "ranks resumes against a job description",
+      "technologies": [
+        "Python",
+        "LangChain"
+      ]
+    },
+    {
+      "title": "Fake News Detector",
+      "description": "classifies news headlines as real or fake",
+      "technologies": [
+        "Flask",
+        "Scikit-learn",
+        "Python"
+      ]
+    }
+  ]
+}

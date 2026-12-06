@@ -1,0 +1,21 @@
+Isha Mishra
+imishra@yahoo.in | 9730651895
+
+EDUCATION
+MCA
+SRM Institute of Science and Technology | Aug 2021 - Jun 2025 | CGPA: 8.6
+
+Class XII (CBSE)
+Doon International School | Passed: Mar 2021 | Percentage: 80.9%
+
+EXPERIENCE
+Backend Developer - Meesho
+Jul 2025 - Present
+Developed REST APIs in C++ used by 3 internal teams.
+
+ML Engineer Intern - Flipkart
+Jun 2022 - Jul 2022
+Cleaned and analysed customer data using NumPy.
+
+SKILLS
+SQL, NumPy, C++, MongoDB, TensorFlow, Pandas, Python, PyTorch, Flask

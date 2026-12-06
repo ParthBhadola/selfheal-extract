@@ -1,0 +1,59 @@
+{
+  "name": "Riya Mehta",
+  "email": "riyam22@gmail.com",
+  "phone": "9771641650",
+  "education": [
+    {
+      "degree": "B.Tech CSE (Data Science)",
+      "institution": "NIT Trichy",
+      "start_date": "2020-07",
+      "end_date": "2024-05",
+      "cgpa": 8.6
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Ryan International School Mumbai",
+      "start_date": null,
+      "end_date": "2020-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Associate Software Engineer",
+      "company": "Tech Mahindra",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "description": "Scikit-learn ke saath ML models train aur evaluate kiye."
+    }
+  ],
+  "skills": [
+    "Pandas",
+    "SQL",
+    "Tableau",
+    "Docker",
+    "Node.js",
+    "MongoDB",
+    "Python",
+    "Scikit-learn"
+  ],
+  "projects": [
+    {
+      "title": "Chat Application",
+      "description": "real-time chatting app",
+      "technologies": [
+        "Node.js",
+        "MongoDB"
+      ]
+    },
+    {
+      "title": "Movie Recommender",
+      "description": "movie suggestions dene wala system",
+      "technologies": [
+        "Python",
+        "Scikit-learn",
+        "Pandas"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Riya Kulkarni",
+  "email": "riya_kulkarni@outlook.com",
+  "phone": "(947) 704-0284",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "Amity University Noida",
+      "start_date": "2023-07",
+      "end_date": "2027-05",
+      "cgpa": 9.6
+    }
+  ],
+  "experience": [],
+  "skills": [
+    "PyTorch",
+    "FastAPI",
+    "Node.js",
+    "Python",
+    "Flask",
+    "Scikit-learn",
+    "NumPy"
+  ],
+  "projects": [
+    {
+      "title": "Fake News Detector",
+      "description": "classifies news headlines as real or fake",
+      "technologies": [
+        "Python",
+        "Flask",
+        "Scikit-learn"
+      ]
+    },
+    {
+      "title": "Traffic Sign Classifier",
+      "description": "CNN that recognises Indian traffic signs",
+      "technologies": [
+        "NumPy",
+        "PyTorch",
+        "Python"
+      ]
+    }
+  ]
+}

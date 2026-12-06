@@ -1,0 +1,67 @@
+{
+  "name": "Meera Rao",
+  "email": "mrao@yahoo.in",
+  "phone": "(944) 041-9907",
+  "education": [
+    {
+      "degree": "MCA",
+      "institution": "Graphic Era University",
+      "start_date": "2020-08",
+      "end_date": "2024-06",
+      "cgpa": 8.3
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "Doon International School",
+      "start_date": null,
+      "end_date": "2020-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "ML Engineer Intern",
+      "company": "Freshworks",
+      "start_date": "2023-06",
+      "end_date": "2023-07",
+      "description": "Cleaned and analysed customer data using PostgreSQL."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "company": "Zomato",
+      "start_date": "2021-06",
+      "end_date": "2021-07",
+      "description": "Wrote Flask services for order processing."
+    }
+  ],
+  "skills": [
+    "Node.js",
+    "Tableau",
+    "Kubernetes",
+    "PostgreSQL",
+    "Python",
+    "PyTorch",
+    "Flask",
+    "Scikit-learn"
+  ],
+  "projects": [
+    {
+      "title": "Face Recognition Attendance System",
+      "description": "marks attendance from classroom camera feed",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "Flask"
+      ]
+    },
+    {
+      "title": "Fake News Detector",
+      "description": "classifies news headlines as real or fake",
+      "technologies": [
+        "Scikit-learn",
+        "Flask",
+        "Python"
+      ]
+    }
+  ]
+}

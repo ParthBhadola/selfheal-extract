@@ -1,0 +1,51 @@
+{
+  "name": "Yash Khan",
+  "email": "ykhan@yahoo.in",
+  "phone": "9969533218",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "IIT Delhi",
+      "start_date": "2020-07",
+      "end_date": "2024-06",
+      "cgpa": 8.4
+    },
+    {
+      "degree": "Class XII (CBSE)",
+      "institution": "St. Xavier's School Jaipur",
+      "start_date": null,
+      "end_date": "2020-03",
+      "cgpa": null
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full Stack Developer",
+      "company": "Paytm",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "description": "Built PostgreSQL reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Deloitte",
+      "start_date": "2022-06",
+      "end_date": "2022-08",
+      "description": "Built NumPy reports that cut weekly reporting time by 30%."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Mu Sigma",
+      "start_date": "2021-06",
+      "end_date": "2021-07",
+      "description": "Cleaned and analysed customer data using PostgreSQL."
+    }
+  ],
+  "skills": [
+    "Java",
+    "Docker",
+    "PostgreSQL",
+    "NumPy"
+  ],
+  "projects": []
+}

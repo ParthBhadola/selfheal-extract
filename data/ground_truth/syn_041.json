@@ -1,0 +1,52 @@
+{
+  "name": "Karan Sharma",
+  "email": "karans76@gmail.com",
+  "phone": "9426551245",
+  "education": [
+    {
+      "degree": "M.Tech in Artificial Intelligence",
+      "institution": "NIT Trichy",
+      "start_date": "2019-08",
+      "end_date": "2023-06",
+      "cgpa": 7.5
+    }
+  ],
+  "experience": [
+    {
+      "role": "Systems Engineer",
+      "company": "HCLTech",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "description": "Set up CI workflows with Git."
+    }
+  ],
+  "skills": [
+    "MongoDB",
+    "Django",
+    "Excel",
+    "Git",
+    "Python",
+    "Pandas",
+    "TensorFlow",
+    "Power BI"
+  ],
+  "projects": [
+    {
+      "title": "Crop Yield Predictor",
+      "description": "predicts crop yield from weather and soil data",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "TensorFlow"
+      ]
+    },
+    {
+      "title": "Sales Dashboard",
+      "description": "interactive dashboard for regional sales KPIs",
+      "technologies": [
+        "Excel",
+        "Power BI"
+      ]
+    }
+  ]
+}

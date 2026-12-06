@@ -1,0 +1,63 @@
+{
+  "name": "Manish Mishra",
+  "email": "manish.mishra@gmail.com",
+  "phone": "+91 95883 65604",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Manipal Institute of Technology",
+      "start_date": "2020-07",
+      "end_date": "2024-06",
+      "cgpa": 7.3
+    }
+  ],
+  "experience": [
+    {
+      "role": "Systems Engineer",
+      "company": "Tech Mahindra",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "description": "Built a churn prediction model using LangChain."
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Zomato",
+      "start_date": "2023-06",
+      "end_date": "2023-07",
+      "description": "Cleaned and analysed customer data using Tableau."
+    },
+    {
+      "role": "Research Intern",
+      "company": "Zoho Corporation",
+      "start_date": "2022-06",
+      "end_date": "2022-07",
+      "description": "Containerised and deployed services using Kubernetes."
+    },
+    {
+      "role": "Research Intern",
+      "company": "Deloitte",
+      "start_date": "2021-06",
+      "end_date": "2021-07",
+      "description": "Developed REST APIs in Python used by 3 internal teams."
+    }
+  ],
+  "skills": [
+    "Node.js",
+    "Kubernetes",
+    "Tableau",
+    "FastAPI",
+    "LangChain",
+    "Python"
+  ],
+  "projects": [
+    {
+      "title": "Resume Screening Tool",
+      "description": "ranks resumes against a job description",
+      "technologies": [
+        "FastAPI",
+        "LangChain",
+        "Python"
+      ]
+    }
+  ]
+}

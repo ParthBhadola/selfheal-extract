@@ -1,0 +1,25 @@
+Kavya Reddy
+kavya_reddy@outlook.com | (985) 133-3320
+
+EDUCATION
+BCA
+SRM Institute of Science and Technology | 7/20 - May-24 | CGPA: 8.1
+
+EXPERIENCE
+Associate Software Engineer - Tech Mahindra
+7/24 - Currently
+Cleaned and analysed customer data using MongoDB.
+
+Research Intern - Mu Sigma
+Jun23 - Aug-23
+Built Spark reports that cut weekly reporting time by 30%.
+
+PROJECTS
+Traffic Sign Classifier (Python, NumPy)
+CNN that recognises Indian traffic signs.
+
+Chat Application (MongoDB, Node.js)
+Real-time chat with group rooms.
+
+SKILLS
+Spark, React, Scikit-learn, Python, NumPy, MongoDB, Node.js

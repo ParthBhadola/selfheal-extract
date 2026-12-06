@@ -1,0 +1,33 @@
+Karan Mishra
+Curriculum  Vitae
+kmishra@yahoo.in | (986) 181-8706
+
+E D U C A T I O N
+B.Tech in Computer Science and Engineering
+Amity University Noida | July 2020 - June 2024 | CGPA: 6.9
+
+E X P E R I E N C E
+Backend Developer - Zomato
+July 2024 - Present
+●  Set up CI workflows with Docker.
+
+Data Science Intern - Wipro
+June 2023 - August 2023
+●  Containerised and deployed services using Docker.
+Page 1 of 2
+
+Software Engineer Intern - Mu Sigma
+June 2021 - July 2021
+●  Built responsive UI screens in React.
+
+P R O J
+E C T S
+Expense Tracker App (React, Node.js)
+Tracks daily spending with monthly reports.
+
+Stock Price Forecaster (Pandas, Python, TensorFlow)
+●  Forecasts closing prices with an LSTM model.
+
+S K I L L S
+Excel, Git, Docker, Spark, React, Node.js, Pandas, Python, TensorFlow
+Page 2 of 2

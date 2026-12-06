@@ -1,0 +1,36 @@
+Siddharth Gupta
+siddharth.gupta@gmail.com | (939) 661-8390
+
+EDUCATION
+B.Sc. Data Science
+BITS Pilani | Jul20 - Jun-24 | CGPA: 9.5
+
+EXPERIENCE
+Associate Software Engineer - HCLTech
+7/24 - Till Date
+Wrote Django services for order processing.
+
+Software Engineer Intern - Fractal Analytics
+Jun23 - Jul-23
+Built Power BI reports that cut weekly reporting time by 30%.
+
+Software Engineer Intern - Paytm
+6/22 - Aug22
+Built Pandas reports that cut weekly reporting time by 30%.
+
+Software Engineer Intern - Bytecraft Labs
+Jun '21 - July, 2021
+Cleaned and analysed customer data using SQL.
+
+PROJECTS
+Traffic Sign Classifier (PyTorch, NumPy)
+CNN that recognises Indian traffic signs.
+
+Sales Dashboard (SQL, Excel, Power BI)
+Interactive dashboard for regional sales KPIs.
+
+College Event Portal (Django, JavaScript, PostgreSQL)
+Event registration and ticketing for college fests.
+
+SKILLS
+Spark, Pandas, Java, Git, PyTorch, NumPy, SQL, Excel, Power BI, Django, JavaScript, PostgreSQL

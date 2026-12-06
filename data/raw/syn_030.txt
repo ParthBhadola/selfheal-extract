@@ -1,0 +1,21 @@
+Karan Chatterjee
+karan_chatterjee@outlook.com | +91-9744685429
+
+EDUCATION
+B.Sc. Data Science
+NIT Trichy | 07/2020 - 06/2024 | CGPA: 6.8
+
+Class XII (CBSE)
+Ryan International School Mumbai | Passed: 03/2020 | Percentage: 74.6%
+
+EXPERIENCE
+Business Analyst - Tech Mahindra
+07/2024 - Present
+Built a churn prediction model using TensorFlow.
+
+Software Engineer Intern - Bytecraft Labs
+06/2023 - 07/2023
+Developed REST APIs in Node.js used by 3 internal teams.
+
+SKILLS
+Git, TensorFlow, Python, React, JavaScript, Node.js, MongoDB

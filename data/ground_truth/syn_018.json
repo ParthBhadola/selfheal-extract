@@ -1,0 +1,55 @@
+{
+  "name": "Lakshmi Chatterjee",
+  "email": "lchatterjee@yahoo.in",
+  "phone": "+91 99514 05188",
+  "education": [
+    {
+      "degree": "BCA",
+      "institution": "Graphic Era University",
+      "start_date": "2018-07",
+      "end_date": "2022-06",
+      "cgpa": 7.4
+    }
+  ],
+  "experience": [
+    {
+      "role": "Research Intern",
+      "company": "Accenture",
+      "start_date": "2019-06",
+      "end_date": "2019-08",
+      "description": "Order processing ke liye Python services likhi."
+    }
+  ],
+  "skills": [
+    "SQL",
+    "Excel",
+    "Node.js",
+    "Git",
+    "PostgreSQL",
+    "JavaScript",
+    "Django",
+    "LangChain",
+    "FastAPI",
+    "Python"
+  ],
+  "projects": [
+    {
+      "title": "College Event Portal",
+      "description": "college fest ke liye registration portal",
+      "technologies": [
+        "PostgreSQL",
+        "JavaScript",
+        "Django"
+      ]
+    },
+    {
+      "title": "Resume Screening Tool",
+      "description": "resumes ko JD ke hisaab se rank karne wala tool",
+      "technologies": [
+        "LangChain",
+        "FastAPI",
+        "Python"
+      ]
+    }
+  ]
+}

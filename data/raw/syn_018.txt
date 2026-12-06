@@ -1,0 +1,14 @@
+Naam: Lakshmi Chatterjee
+Contact: lchatterjee@yahoo.in, phone +91 99514 05188
+
+Padhai Likhai (Education):
+- BCA, Graphic Era University se (Jul 2018 se Jun 2022 tak), CGPA: 7.4
+
+Kaam ka Anubhav:
+- Accenture mein Research Intern (Jun 2019 se Aug 2019). Order processing ke liye Python services likhi.
+
+Projects jo maine banaye:
+- College Event Portal: ek college fest ke liye registration portal. Tech: PostgreSQL, JavaScript, Django
+- Resume Screening Tool: ek resumes ko JD ke hisaab se rank karne wala tool. Tech: LangChain, FastAPI, Python
+
+Skills jo aate hain: SQL, Excel, Node.js, Git, PostgreSQL, JavaScript, Django, LangChain, FastAPI, Python

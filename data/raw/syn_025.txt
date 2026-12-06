@@ -1,0 +1,36 @@
+Arjun Nair
+anair@yahoo.in | +91-9841218491
+
+EDUCATION
+B.Tech CSE (Data Science)
+Manipal Institute of Technology | 8/21 - May-25 | CGPA: 9.2
+
+Class XII (CBSE)
+Ryan International School Mumbai | Passed: Mar-21 | Percentage: 85.7%
+
+EXPERIENCE
+Full Stack Developer - Deloitte
+Jul-25 - Currently
+Built MongoDB reports that cut weekly reporting time by 30%.
+
+Software Engineer Intern - Razorpay
+6/24 - Aug '24
+Built responsive UI screens in JavaScript.
+
+Data Science Intern - Flipkart
+2023.06 - Jul '23
+Built a churn prediction model using LangChain.
+
+Data Science Intern - Freshworks
+Jun22 - 2022.08
+Containerised and deployed services using Docker.
+
+PROJECTS
+Hindi Sentiment Analyzer (Pandas, PyTorch)
+Sentiment analysis of Hindi tweets.
+
+Chat Application (JavaScript, MongoDB, Node.js)
+Real-time chat with group rooms.
+
+SKILLS
+Spark, LangChain, Docker, Django, TensorFlow, Pandas, PyTorch, JavaScript, MongoDB, Node.js

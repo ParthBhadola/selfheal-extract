@@ -1,0 +1,59 @@
+{
+  "name": "Yash Das",
+  "email": "yash.das@gmail.com",
+  "phone": "(951) 483-8889",
+  "education": [
+    {
+      "degree": "B.Sc. Data Science",
+      "institution": "Christ University Bangalore",
+      "start_date": "2022-07",
+      "end_date": "2026-05",
+      "cgpa": 7.4
+    }
+  ],
+  "experience": [
+    {
+      "role": "Data Science Intern",
+      "company": "Mu Sigma",
+      "start_date": "2025-06",
+      "end_date": "2025-08",
+      "description": "Built a churn prediction model using LangChain."
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "Deloitte",
+      "start_date": "2023-06",
+      "end_date": "2023-08",
+      "description": "Built Pandas reports that cut weekly reporting time by 30%."
+    }
+  ],
+  "skills": [
+    "PostgreSQL",
+    "Git",
+    "LangChain",
+    "Scikit-learn",
+    "Python",
+    "Flask",
+    "PyTorch",
+    "Pandas"
+  ],
+  "projects": [
+    {
+      "title": "Face Recognition Attendance System",
+      "description": "marks attendance from classroom camera feed",
+      "technologies": [
+        "Python",
+        "Flask",
+        "PyTorch"
+      ]
+    },
+    {
+      "title": "Hindi Sentiment Analyzer",
+      "description": "sentiment analysis of Hindi tweets",
+      "technologies": [
+        "Python",
+        "Pandas"
+      ]
+    }
+  ]
+}

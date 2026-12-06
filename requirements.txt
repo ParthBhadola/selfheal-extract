@@ -1,0 +1,16 @@
+# Runtime: what the Streamlit app and the FastAPI endpoint need.
+# Streamlit Community Cloud installs exactly this file, so keep it lean.
+pydantic>=2.6,<3
+rapidfuzz>=3.0
+python-dotenv>=1.0
+pdfplumber>=0.11
+pandas>=2.0
+langchain-core>=1.0
+langchain-google-genai>=4.0
+langchain-groq>=1.0
+langchain-mistralai>=1.0
+langchain-openai>=1.0
+streamlit>=1.40
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
