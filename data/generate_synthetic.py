@@ -375,7 +375,7 @@ def render_two_column_pdf(rec, meta, d, path):
         for p in rec["projects"]:
             right += [p["title"], "Tech: " + ", ".join(p["technologies"])] + wrap(sentence(p["description"]), right_w) + [""]
 
-    c = canvas.Canvas(str(path), pagesize=A4)
+    c = canvas.Canvas(str(path), pagesize=A4, invariant=1)   # invariant: no timestamp, so reruns are byte-identical
     c.setTitle("resume")
     c.setFont("Helvetica-Bold", 16)
     c.drawString(40, 800, rec["name"])

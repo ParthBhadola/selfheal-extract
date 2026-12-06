@@ -14,7 +14,7 @@ Single-pass LLM extraction breaks the schema more often than you'd think. Keys g
 | 4 | Synthetic dataset + ground truth | done |
 | 5 | Experiments, MLflow, charts | done (needs your real run) |
 | 6 | Streamlit app, FastAPI, deployment | done (deploy from your GitHub) |
-| 7 | Report | — |
+| 7 | Report | draft done (results pending the benchmark run) |
 
 ## Failure taxonomy
 

@@ -124,3 +124,13 @@ def test_streamlit_sample_extraction_flow(monkeypatch):
     metrics = {m.label: m.value for m in at.metric}
     assert metrics["Result"] == "Valid" and metrics["Attempts"] == "2"
     assert any("type_error @ skills" in md.value for md in at.markdown)
+
+
+def test_sidebar_starts_on_configured_provider(monkeypatch):
+    from streamlit.testing.v1 import AppTest
+    monkeypatch.setenv("LLM_PROVIDER", "groq")
+    monkeypatch.setenv("LLM_MODEL", "openai/gpt-oss-120b")
+    at = AppTest.from_file(str(Path(__file__).parent.parent / "app" / "streamlit_app.py"), default_timeout=60)
+    at.run()
+    assert at.sidebar.selectbox[0].value == "groq"
+    assert at.sidebar.text_input[0].value == "openai/gpt-oss-120b"

@@ -57,4 +57,4 @@ def test_env_model_ignored_when_provider_overridden(monkeypatch):
     monkeypatch.setenv("LLM_MODEL", "gemini-2.5-flash")
     monkeypatch.setenv("GROQ_API_KEY", "dummy-key")
     client = LLMClient.from_env(provider="groq")
-    assert client.model_name == "groq/llama-3.3-70b-versatile"
+    assert client.model_name == "groq/openai/gpt-oss-120b"

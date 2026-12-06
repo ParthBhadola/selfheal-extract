@@ -61,7 +61,7 @@ def test_generator_is_deterministic():
     """Regenerating must produce byte-identical files (seeded RNG)."""
     def digest():
         h = hashlib.sha256()
-        for path in sorted((DATA / "ground_truth").glob("syn_*.json")) + sorted((DATA / "raw").glob("syn_*.txt")):
+        for path in sorted((DATA / "ground_truth").glob("syn_*.json")) + sorted((DATA / "raw").glob("syn_*.*")):
             h.update(path.read_bytes())
         return h.hexdigest()
 

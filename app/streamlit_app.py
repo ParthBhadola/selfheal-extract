@@ -87,8 +87,14 @@ def render_timeline(result) -> None:
 
 with st.sidebar:
     st.header("Settings")
-    provider = st.selectbox("Provider", list(DEFAULT_MODELS), index=0)
-    model = st.text_input("Model", placeholder=DEFAULT_MODELS[provider])
+    # Start on whatever .env / Streamlit secrets configure, not always the first provider in the list
+    providers = list(DEFAULT_MODELS)
+    env_provider = os.getenv("LLM_PROVIDER", "gemini").lower()
+    provider = st.selectbox("Provider", providers,
+                            index=providers.index(env_provider) if env_provider in providers else 0)
+    env_model = os.getenv("LLM_MODEL", "") if provider == env_provider else ""
+    model = st.text_input("Model", value=env_model, placeholder=DEFAULT_MODELS[provider],
+                          key=f"model_{provider}")   # per-provider key: switching provider clears a stale model name
     user_key = st.text_input(f"Your {API_KEY_ENV[provider]} (optional)", type="password",
                              help="Used only for your session. Leave blank to use the app's key.")
     max_retries = st.slider("Max retries (repairs)", 0, MAX_RETRIES_ALLOWED, 3,
